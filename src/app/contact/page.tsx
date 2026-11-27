@@ -2,6 +2,7 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { TrackedEmail, TrackedTel } from "@/components/analytics/TrackedLink";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { hasEmail, hasPhone, site } from "@/config/site";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
@@ -40,8 +41,8 @@ export default function ContactPage() {
             </h1>
             <p className="mt-5 text-lg leading-8 text-muted">
               {hasPhone() || hasEmail()
-                ? "Use the form above or the published contact details to reach the team."
-                : "Use the form above and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
+                ? "Use the form below or the published contact details to reach the team."
+                : "Use the form below and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               <div>
@@ -71,6 +72,7 @@ export default function ContactPage() {
             </dl>
         </div>
       </Section>
+      <CtaBand leadType="contact" />
     </SiteShell>
   );
 }

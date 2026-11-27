@@ -2,6 +2,7 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { LouisianaMap } from "@/components/sections/LouisianaMap";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { locationsByRegion } from "@/content/locations";
@@ -44,6 +45,7 @@ export default function ServiceAreasPage() {
           regions, not offices.
         </p>
       </Section>
+      <CtaBand leadType="service-areas" />
       <Section tone="paper">
         <LouisianaMap />
       </Section>

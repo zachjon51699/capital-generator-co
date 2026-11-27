@@ -1,5 +1,6 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Section } from "@/components/ui/Section";
 
 export default function NotFound() {
@@ -24,6 +25,7 @@ export default function NotFound() {
           </ButtonLink>
         </div>
       </Section>
+      <CtaBand leadType="not-found" />
     </SiteShell>
   );
 }

@@ -2,6 +2,7 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
@@ -43,6 +44,7 @@ export default function BuyingGuidePage() {
           dealer today. Request a free consultation when you are ready to talk about your home.
         </p>
       </Section>
+      <CtaBand leadType="buying-guide" />
       <Section tone="paper">
         <ol className="grid gap-6 md:grid-cols-2">
           {[

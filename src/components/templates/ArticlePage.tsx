@@ -4,6 +4,7 @@ import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { articleCategories, relatedArticles } from "@/content/articles";
 import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, webPageJsonLd } from "@/lib/seo";
 import type { Article } from "@/types/content";
@@ -53,7 +54,12 @@ export function ArticlePage({ article }: { article: Article }) {
             priority
           />
         </div>
-        <div className="prose-cgc mt-10 max-w-3xl">
+      </Section>
+
+      <CtaBand leadType={`article-${article.slug}`} />
+
+      <Section>
+        <div className="prose-cgc max-w-3xl">
           {article.sections.map((section) => (
             <section key={section.heading}>
               <h2>{section.heading}</h2>

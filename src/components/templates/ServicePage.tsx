@@ -4,6 +4,7 @@ import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { ctas } from "@/config/site";
 import {
   breadcrumbJsonLd,
@@ -57,6 +58,8 @@ export function ServicePage({ service }: { service: ServicePageData }) {
           </div>
         </div>
       </Section>
+
+      <CtaBand leadType={service.slug} />
 
       <Section tone="paper">
         <div className="grid gap-6 md:grid-cols-3">

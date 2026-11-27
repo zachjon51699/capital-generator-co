@@ -1,6 +1,7 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { generalFaqs } from "@/content/faqs";
@@ -43,7 +44,10 @@ export default function FaqPage() {
           Direct answers. If a claim would require a license, a completed job, or a phone number we
           do not have, it is not on this list.
         </p>
-        <div className="mt-10 max-w-3xl">
+      </Section>
+      <CtaBand leadType="faq" />
+      <Section>
+        <div className="max-w-3xl">
           <FaqList items={generalFaqs} />
         </div>
       </Section>

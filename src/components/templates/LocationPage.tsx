@@ -3,6 +3,7 @@ import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { ctas } from "@/config/site";
 import { getLocation } from "@/content/locations";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webPageJsonLd } from "@/lib/seo";
@@ -53,6 +54,8 @@ export function LocationPage({ location }: { location: LocationData }) {
           </ButtonLink>
         </div>
       </Section>
+
+      <CtaBand leadType={`city-${location.slug}`} />
 
       <Section tone="paper">
         <div className="grid gap-10 lg:grid-cols-2">

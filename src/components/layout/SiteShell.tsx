@@ -4,16 +4,13 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { LandingHeader } from "@/components/layout/LandingHeader";
 import { StickyMobileCta } from "@/components/layout/StickyMobileCta";
-import { CtaBand } from "@/components/ui/CtaBand";
 
 export function SiteShell({
   children,
   minimal = false,
-  showLeadForm = true,
 }: {
   children: React.ReactNode;
   minimal?: boolean;
-  showLeadForm?: boolean;
 }) {
   return (
     <>
@@ -29,7 +26,6 @@ export function SiteShell({
         </Suspense>
       )}
       <div id="main" className="pb-24 md:pb-0">
-        {showLeadForm ? <CtaBand leadType="page-top" /> : null}
         {children}
       </div>
       {minimal ? null : <Footer />}

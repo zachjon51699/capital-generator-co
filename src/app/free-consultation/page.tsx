@@ -1,5 +1,6 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { landingFaqs } from "@/content/faqs";
 import { prelaunchDisclosure } from "@/config/site";
@@ -32,10 +33,13 @@ export default function FreeConsultationPage() {
           </h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
             Whole-home standby generators for homeowners across Greater Baton Rouge and South
-            Louisiana. Use the form above — we will follow up. Submitting this form does not book
+            Louisiana. Use the form below — we will follow up. Submitting this form does not book
             an installation or require a deposit.
           </p>
-          <h2 className="mt-12 font-display text-3xl text-navy">Why homeowners request a consultation</h2>
+        </div>
+        <CtaBand leadType="free-consultation" />
+        <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+          <h2 className="font-display text-3xl text-navy">Why homeowners request a consultation</h2>
           <ul className="mt-6 max-w-3xl space-y-4 text-sm leading-6 text-muted">
             <li>
               <strong className="text-navy">Automatic backup, not cords.</strong> Standby systems

@@ -6,6 +6,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { getBrand } from "@/content/brands";
 import { services } from "@/content/services";
 import { ctas } from "@/config/site";
@@ -120,7 +121,10 @@ export default async function GeneratorSlugPage({
           Stock-style photograph of equipment of this type. Not an official manufacturer image and
           not a completed Capital Generator Co. installation.
         </p>
-        <div className="prose-cgc mt-10 max-w-3xl">
+      </Section>
+      <CtaBand leadType={`brand-${brand.slug}`} />
+      <Section>
+        <div className="prose-cgc max-w-3xl">
           {brand.sections.map((section) => (
             <section key={section.heading}>
               <h2>{section.heading}</h2>

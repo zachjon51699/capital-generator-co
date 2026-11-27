@@ -6,6 +6,7 @@ import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { installationSteps } from "@/content/process";
 import { site } from "@/config/site";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -45,6 +46,7 @@ export default function AboutPage() {
           through your home.
         </p>
       </Section>
+      <CtaBand leadType="about" />
       <Section tone="paper">
         <div className="grid gap-8 lg:grid-cols-2">
           <div>

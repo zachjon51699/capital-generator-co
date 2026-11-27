@@ -1,5 +1,6 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Section } from "@/components/ui/Section";
 import { site } from "@/config/site";
 import { buildMetadata } from "@/lib/seo";
@@ -22,7 +23,10 @@ export default function TermsPage() {
         />
         <h1 className="mt-8 font-display text-4xl text-navy">Terms of Use</h1>
         <p className="mt-3 text-sm text-muted">Last updated November 27, 2026</p>
-        <div className="prose-cgc mt-8 max-w-3xl">
+      </Section>
+      <CtaBand leadType="terms" />
+      <Section>
+        <div className="prose-cgc max-w-3xl">
           <p>
             By using {site.domain} you agree to these terms. The site provides educational
             information about residential standby generators and a way to request a consultation

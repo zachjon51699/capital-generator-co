@@ -3,6 +3,7 @@ import type { Route } from "next";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { articleCategories, articles } from "@/content/articles";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
@@ -42,6 +43,7 @@ export default function BlogIndexPage() {
           fabricate statistics, prices, or completed-job stories.
         </p>
       </Section>
+      <CtaBand leadType="blog" />
       <Section tone="paper">
         <div className="grid gap-6 md:grid-cols-2">
           {articles.map((article) => (

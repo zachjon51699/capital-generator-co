@@ -25,7 +25,7 @@ export default function HomePage() {
   const cta = ctas();
 
   return (
-    <SiteShell showLeadForm={false}>
+    <SiteShell>
       <JsonLd
         data={[
           webPageJsonLd({
