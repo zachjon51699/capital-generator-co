@@ -1,5 +1,4 @@
 import { SiteShell } from "@/components/layout/SiteShell";
-import { LeadForm } from "@/components/forms/LeadForm";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { TrackedEmail, TrackedTel } from "@/components/analytics/TrackedLink";
@@ -34,16 +33,15 @@ export default function ContactPage() {
       />
       <Section>
         <Breadcrumbs items={crumbs} />
-        <div className="mt-8 grid gap-10 lg:grid-cols-2">
-          <div>
+        <div className="mt-8 max-w-2xl">
             <Eyebrow>Contact</Eyebrow>
             <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
               Request a free consultation.
             </h1>
             <p className="mt-5 text-lg leading-8 text-muted">
               {hasPhone() || hasEmail()
-                ? "Use the form or the published contact details to reach the team."
-                : "Use the form and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
+                ? "Use the form above or the published contact details to reach the team."
+                : "Use the form above and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               <div>
@@ -71,8 +69,6 @@ export default function ContactPage() {
                 <dd className="mt-1 text-muted">No public office is listed.</dd>
               </div>
             </dl>
-          </div>
-          <LeadForm leadType="contact" />
         </div>
       </Section>
     </SiteShell>

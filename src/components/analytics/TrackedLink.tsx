@@ -67,19 +67,25 @@ export function TrackedConsultation({
   location: string;
   onClick?: () => void;
 }) {
+  const handleClick = () => {
+    pushEvent({
+      event: "consultation_click",
+      page: typeof window === "undefined" ? "" : window.location.pathname,
+      cta_location: location,
+    });
+    onClick?.();
+  };
+
+  if (href.startsWith("#")) {
+    return (
+      <a href={href} className={className} onClick={handleClick}>
+        {children}
+      </a>
+    );
+  }
+
   return (
-    <Link
-      href={href as Route}
-      className={className}
-      onClick={() => {
-        pushEvent({
-          event: "consultation_click",
-          page: typeof window === "undefined" ? "" : window.location.pathname,
-          cta_location: location,
-        });
-        onClick?.();
-      }}
-    >
+    <Link href={href as Route} className={className} onClick={handleClick}>
       {children}
     </Link>
   );

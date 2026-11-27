@@ -1,7 +1,6 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { installationSteps } from "@/content/process";
@@ -93,7 +92,6 @@ export default function AboutPage() {
           ))}
         </ol>
       </Section>
-      <CtaBand title="If this is the company you want to hear from, say so." leadType="about" />
     </SiteShell>
   );
 }

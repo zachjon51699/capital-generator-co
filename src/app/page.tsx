@@ -3,7 +3,6 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { LouisianaMap } from "@/components/sections/LouisianaMap";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { ctas, site } from "@/config/site";
@@ -267,7 +266,6 @@ export default function HomePage() {
         </div>
       </Section>
 
-      <CtaBand />
     </SiteShell>
   );
 }

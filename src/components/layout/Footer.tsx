@@ -68,14 +68,13 @@ export function Footer() {
               <p>
                 <TrackedTel href={site.contact.phoneHref}>{site.contact.phone}</TrackedTel>
               </p>
-            ) : (
-              <p>Use the consultation form to reach us.</p>
-            )}
+            ) : null}
             {hasEmail() ? (
               <p>
                 <TrackedEmail href={`mailto:${site.contact.email}`}>{site.contact.email}</TrackedEmail>
               </p>
-            ) : (
+            ) : null}
+            {hasPhone() || hasEmail() ? null : (
               <p>Use the consultation form to reach us.</p>
             )}
           </div>

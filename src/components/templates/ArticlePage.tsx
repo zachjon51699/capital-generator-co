@@ -1,5 +1,4 @@
 import Image from "next/image";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -109,7 +108,6 @@ export function ArticlePage({ article }: { article: Article }) {
         </Section>
       ) : null}
 
-      <CtaBand leadType={`article-${article.slug}`} />
     </>
   );
 }

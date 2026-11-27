@@ -1,4 +1,3 @@
-import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -105,10 +104,6 @@ export function LocationPage({ location }: { location: LocationData }) {
         </div>
       </Section>
 
-      <CtaBand
-        title={`Register interest for ${location.name}`}
-        leadType={`location-${location.slug}`}
-      />
     </>
   );
 }

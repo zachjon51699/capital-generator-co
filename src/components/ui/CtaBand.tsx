@@ -9,7 +9,7 @@ export function CtaBand({
   leadType?: string;
 }) {
   return (
-    <Section tone="navy" id="register">
+    <Section tone="navy" id="register" compact>
       <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <Eyebrow>South Louisiana</Eyebrow>

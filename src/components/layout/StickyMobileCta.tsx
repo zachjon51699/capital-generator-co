@@ -10,7 +10,7 @@ export function StickyMobileCta() {
     <div className="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-white p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_rgba(16,38,61,0.12)] md:hidden">
       <div className="flex gap-2">
         <TrackedConsultation
-          href={cta.mobile.href}
+          href="#register"
           location="sticky-mobile"
           className={buttonClass("primary", "flex-1")}
         >

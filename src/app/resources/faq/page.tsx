@@ -1,7 +1,6 @@
 import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { generalFaqs } from "@/content/faqs";
@@ -48,7 +47,6 @@ export default function FaqPage() {
           <FaqList items={generalFaqs} />
         </div>
       </Section>
-      <CtaBand leadType="faq" />
     </SiteShell>
   );
 }

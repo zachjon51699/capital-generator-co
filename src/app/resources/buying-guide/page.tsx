@@ -2,7 +2,6 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { ButtonLink } from "@/components/ui/Button";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
@@ -97,7 +96,6 @@ export default function BuyingGuidePage() {
           </ButtonLink>
         </div>
       </Section>
-      <CtaBand title="Bring your list. We will file it for launch." leadType="buying-guide" />
     </SiteShell>
   );
 }
