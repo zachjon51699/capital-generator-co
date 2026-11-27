@@ -10,16 +10,15 @@ export function CtaBand({
   leadType?: string;
 }) {
   return (
-    <section id="register" className="relative overflow-hidden bg-navy">
+    <section id="register" className="relative overflow-hidden bg-navy-800">
       <Image
-        src="/images/hero-standby-louisiana-home.jpg"
-        alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
+        src="/images/louisiana-storm-sky.jpg"
+        alt="Storm clouds gathering over a South Louisiana neighborhood street lined with live oaks"
         fill
-        priority
         className="object-cover"
         sizes="100vw"
       />
-      <div className="absolute inset-0 bg-navy/70" />
+      <div className="absolute inset-0 bg-navy-800/75" />
       <div className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
