@@ -76,5 +76,7 @@ export type BrandPage = {
   metaDescription: string;
   h1: string;
   lede: string;
+  image: string;
+  imageAlt: string;
   sections: { heading: string; paragraphs: string[] }[];
 };

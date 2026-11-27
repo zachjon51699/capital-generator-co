@@ -7,6 +7,7 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { ctas, isPrelaunch, site } from "@/config/site";
+import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { homepageFaqs } from "@/content/faqs";
 import { publishedLocations } from "@/content/locations";
 import { benefits, installationSteps } from "@/content/process";
@@ -115,6 +116,43 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+      </Section>
+
+      <Section>
+        <Eyebrow>Planned manufacturer lineup</Eyebrow>
+        <h2 className="mt-3 max-w-3xl font-display text-3xl text-navy sm:text-4xl">
+          Generac, Briggs & Stratton, and Kohler
+        </h2>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-muted">{plannedManufacturerLineup}</p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {brands.map((brand) => (
+            <article key={brand.slug} className="border border-line">
+              <div className="relative aspect-[4/3] overflow-hidden bg-paper">
+                <Image
+                  src={brand.image}
+                  alt={brand.imageAlt}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                />
+              </div>
+              <div className="p-5">
+                <h3 className="font-sans text-lg font-bold text-navy">{brand.name}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted">
+                  Planned representation at launch. Educational page — not an authorized dealer
+                  listing.
+                </p>
+                <ButtonLink href={brand.path} variant="secondary" className="mt-4">
+                  {brand.name} overview
+                </ButtonLink>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p className="mt-4 text-xs leading-5 text-muted">
+          Photographs are stock-style images of equipment of this type, not official manufacturer
+          photography and not completed Capital Generator Co. installations.
+        </p>
       </Section>
 
       <Section>

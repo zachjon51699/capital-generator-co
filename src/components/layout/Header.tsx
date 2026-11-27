@@ -51,6 +51,11 @@ export function Header() {
                 onMouseEnter={() => setOpenMenu(item.label)}
                 onMouseLeave={() => setOpenMenu(null)}
                 onFocus={() => setOpenMenu(item.label)}
+                onBlur={(event) => {
+                  if (!event.currentTarget.contains(event.relatedTarget as Node)) {
+                    setOpenMenu(null);
+                  }
+                }}
               >
                 <Link
                   href={item.href as Route}
@@ -65,8 +70,13 @@ export function Header() {
                 </Link>
                 <div
                   className={cn(
-                    "absolute left-0 top-full z-20 hidden w-80 border border-line bg-white p-3 shadow-lg group-focus-within:block",
-                    openMenu === item.label && "block",
+                    "absolute left-0 top-full z-20 border border-line bg-white p-3 shadow-lg",
+                    item.children.length > 6 ? "w-[38rem]" : "w-80",
+                    openMenu === item.label
+                      ? item.children.length > 6
+                        ? "grid grid-cols-2 gap-1"
+                        : "block"
+                      : "hidden",
                   )}
                 >
                   {item.children.map((child) => (

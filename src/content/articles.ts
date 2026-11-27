@@ -439,7 +439,7 @@ export const articles: Article[] = [
         heading: "Start with loads and fuel, not a brand",
         paragraphs: [
           "Write the must-run list. Note natural gas, propane, or neither. Photograph the panel directory and the likely outdoor location. Those four things eliminate more bad purchases than any brochure.",
-          "Brand pages on this site are educational. Capital Generator Co. is not an authorized dealer for Generac, Briggs & Stratton, or Kohler. Do not let a logo substitute for a load list.",
+          "Brand pages on this site are educational. Capital Generator Co. plans to represent Generac, Briggs & Stratton, and Kohler, and is not an authorized dealer for those manufacturers today. Do not let a logo substitute for a load list.",
         ],
       },
       {

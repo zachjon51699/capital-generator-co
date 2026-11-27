@@ -3,8 +3,10 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { Eyebrow, Section } from "@/components/ui/Section";
+import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { installationSteps } from "@/content/process";
 import { site } from "@/config/site";
+import { ButtonLink } from "@/components/ui/Button";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
@@ -63,6 +65,19 @@ export default function AboutPage() {
             </p>
           </div>
         </div>
+      </Section>
+      <Section>
+        <h2 className="font-display text-3xl text-navy">Planned manufacturer lineup</h2>
+        <p className="mt-4 max-w-3xl text-base leading-7 text-muted">{plannedManufacturerLineup}</p>
+        <ul className="mt-6 flex flex-wrap gap-3">
+          {brands.map((brand) => (
+            <li key={brand.slug}>
+              <ButtonLink href={brand.path} variant="secondary">
+                {brand.name}
+              </ButtonLink>
+            </li>
+          ))}
+        </ul>
       </Section>
       <Section>
         <h2 className="font-display text-3xl text-navy">Anticipated process</h2>

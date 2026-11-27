@@ -46,6 +46,21 @@ export const primaryNav: NavItem[] = [
         href: "/generators/propane/",
         description: "On-site LP fuel for homes without a gas meter.",
       },
+      {
+        label: "Generac",
+        href: "/generators/generac/",
+        description: "Planned Generac home standby lineup — not an authorized dealer today.",
+      },
+      {
+        label: "Briggs & Stratton",
+        href: "/generators/briggs-stratton/",
+        description: "Planned Briggs & Stratton lineup — not an authorized dealer today.",
+      },
+      {
+        label: "Kohler",
+        href: "/generators/kohler/",
+        description: "Planned Kohler lineup — not an authorized dealer today.",
+      },
     ],
   },
   {
@@ -98,6 +113,9 @@ export const footerNav = {
     { label: "Installation cost", href: "/generators/installation-cost/" },
     { label: "Residential installation", href: "/services/residential-installation/" },
     { label: "Automatic transfer switches", href: "/services/automatic-transfer-switches/" },
+    { label: "Generac", href: "/generators/generac/" },
+    { label: "Briggs & Stratton", href: "/generators/briggs-stratton/" },
+    { label: "Kohler", href: "/generators/kohler/" },
   ],
   resources: [
     { label: "Buying guide", href: "/resources/buying-guide/" },

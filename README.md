@@ -32,7 +32,7 @@ Edit `src/config/site.ts` to switch `operatingMode` from `prelaunch` to `operati
 - Services: `src/content/services.ts`
 - Locations: `src/content/locations.ts` (`published: true` plus unique copy to go live)
 - Articles: `src/content/articles.ts`
-- Brand drafts: `src/content/brands.ts` (noindex until a dealer relationship exists)
+- Brand drafts: `src/content/brands.ts` (planned Generac, Briggs & Stratton, and Kohler lineup; noindex until a dealer relationship exists)
 
 ## Honesty rules
 

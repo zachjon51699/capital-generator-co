@@ -9,7 +9,7 @@ export const homepageFaqs: FaqItem[] = [
   {
     question: "Do you currently claim to be licensed, insured, or a factory-authorized dealer?",
     answer:
-      "No. Those claims will appear on this site only after they are independently verified. Educational pages about Generac, Briggs & Stratton, and Kohler/Rehlko products are informational and do not mean Capital Generator Co. is an authorized dealer.",
+      "No. Those claims will appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler at launch. Educational pages about those products are informational and do not mean Capital Generator Co. is an authorized dealer today.",
   },
   {
     question: "What parts of Louisiana do you plan to serve?",

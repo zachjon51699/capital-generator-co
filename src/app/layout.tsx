@@ -33,6 +33,9 @@ export const metadata: Metadata = {
     "standby generators Louisiana",
     "residential generator installation",
     "hurricane backup power",
+    "Generac generators Louisiana",
+    "Briggs and Stratton standby generators",
+    "Kohler generators Louisiana",
   ],
   openGraph: {
     siteName: site.name,

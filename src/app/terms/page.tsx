@@ -43,8 +43,8 @@ export default function TermsPage() {
           <h2>Accuracy</h2>
           <p>
             We work to keep information accurate and to avoid unverified claims. Manufacturer pages
-            are educational and do not imply authorization. Permitting notes tell you to confirm
-            with the local building department.
+            describe a planned Generac, Briggs & Stratton, and Kohler lineup and do not imply current
+            authorization. Permitting notes tell you to confirm with the local building department.
           </p>
           <h2>Liability</h2>
           <p>

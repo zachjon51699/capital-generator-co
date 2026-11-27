@@ -39,8 +39,9 @@ export default function BuyingGuidePage() {
           Generator buying guide for South Louisiana homes
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Use this as a sequence, not a catalog. Brand pages on this site are educational. Capital
-          Generator Co. is not an authorized dealer and is not installing yet.
+          Use this as a sequence, not a catalog. Capital Generator Co. plans to represent Generac,
+          Briggs & Stratton, and Kohler at launch. Those pages are educational. We are not an
+          authorized dealer today and are not installing yet.
         </p>
       </Section>
       <Section tone="paper">
