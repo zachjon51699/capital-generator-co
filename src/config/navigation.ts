@@ -1,0 +1,114 @@
+export type NavChild = {
+  label: string;
+  href: string;
+  description?: string;
+};
+
+export type NavItem = {
+  label: string;
+  href: string;
+  children?: NavChild[];
+};
+
+export const primaryNav: NavItem[] = [
+  { label: "Home", href: "/" },
+  {
+    label: "Generators",
+    href: "/generators/whole-home/",
+    children: [
+      {
+        label: "Whole-Home Generators",
+        href: "/generators/whole-home/",
+        description: "Keep essential and whole-home circuits powered during an outage.",
+      },
+      {
+        label: "Standby Generators",
+        href: "/generators/standby/",
+        description: "How automatic standby systems start, transfer, and shut down.",
+      },
+      {
+        label: "Generator Sizing",
+        href: "/generators/sizing/",
+        description: "Load, HVAC, fuel, and service capacity — not square footage alone.",
+      },
+      {
+        label: "Installation Cost",
+        href: "/generators/installation-cost/",
+        description: "The variables that shape a Louisiana standby installation budget.",
+      },
+      {
+        label: "Natural Gas Generators",
+        href: "/generators/natural-gas/",
+        description: "Utility-fed fuel where natural gas is available at the home.",
+      },
+      {
+        label: "Propane Generators",
+        href: "/generators/propane/",
+        description: "On-site LP fuel for homes without a gas meter.",
+      },
+    ],
+  },
+  {
+    label: "Services",
+    href: "/services/residential-installation/",
+    children: [
+      {
+        label: "Residential Installation",
+        href: "/services/residential-installation/",
+        description: "The planned path from interest list to a permitted install.",
+      },
+      {
+        label: "Automatic Transfer Switches",
+        href: "/services/automatic-transfer-switches/",
+        description: "How the home disconnects from the utility and connects to backup.",
+      },
+      {
+        label: "Generator Replacement",
+        href: "/services/generator-replacement/",
+        description: "When an aging unit, pad, or transfer setup needs a new plan.",
+      },
+    ],
+  },
+  { label: "Service Areas", href: "/service-areas/" },
+  {
+    label: "Resources",
+    href: "/resources/buying-guide/",
+    children: [
+      {
+        label: "Generator Buying Guide",
+        href: "/resources/buying-guide/",
+      },
+      { label: "Frequently Asked Questions", href: "/resources/faq/" },
+      {
+        label: "Hurricane Preparedness",
+        href: "/resources/hurricane-preparedness/",
+      },
+      { label: "Blog", href: "/resources/blog/" },
+    ],
+  },
+  { label: "About Us", href: "/about/" },
+  { label: "Contact", href: "/contact/" },
+];
+
+export const footerNav = {
+  explore: [
+    { label: "Whole-home generators", href: "/generators/whole-home/" },
+    { label: "Standby generators", href: "/generators/standby/" },
+    { label: "Generator sizing", href: "/generators/sizing/" },
+    { label: "Installation cost", href: "/generators/installation-cost/" },
+    { label: "Residential installation", href: "/services/residential-installation/" },
+    { label: "Automatic transfer switches", href: "/services/automatic-transfer-switches/" },
+  ],
+  resources: [
+    { label: "Buying guide", href: "/resources/buying-guide/" },
+    { label: "FAQs", href: "/resources/faq/" },
+    { label: "Hurricane preparedness", href: "/resources/hurricane-preparedness/" },
+    { label: "Blog", href: "/resources/blog/" },
+    { label: "About", href: "/about/" },
+    { label: "Contact", href: "/contact/" },
+  ],
+  legal: [
+    { label: "Privacy Policy", href: "/privacy/" },
+    { label: "Terms of Use", href: "/terms/" },
+  ],
+};
