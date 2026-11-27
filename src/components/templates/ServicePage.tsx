@@ -36,7 +36,7 @@ export function ServicePage({ service }: { service: ServicePageData }) {
         <Breadcrumbs items={crumbs} />
         <div className="mt-8 grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <Eyebrow>Planned residential service</Eyebrow>
+            <Eyebrow>Residential standby generators</Eyebrow>
             <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">{service.h1}</h1>
             <p className="mt-5 text-lg leading-8 text-muted">{service.lede}</p>
             <div className="mt-8 flex flex-wrap gap-3">

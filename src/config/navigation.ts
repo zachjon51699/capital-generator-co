@@ -70,7 +70,7 @@ export const primaryNav: NavItem[] = [
       {
         label: "Residential Installation",
         href: "/services/residential-installation/",
-        description: "The planned path from interest list to a permitted install.",
+        description: "The path from consultation to a permitted install.",
       },
       {
         label: "Automatic Transfer Switches",

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ctas, isPrelaunch, prelaunchDisclosure } from "@/config/site";
+import { ctas, prelaunchDisclosure } from "@/config/site";
 import { readAttribution, trackLeadSubmit } from "@/lib/analytics";
 import { buttonClass } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -114,9 +114,8 @@ export function LeadForm({
     >
       <h2 className="font-display text-2xl text-navy sm:text-3xl">{copy.formTitle}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">
-        {isPrelaunch()
-          ? "Tell us about your home. We will use this to share launch information — not to schedule an installation."
-          : "Share a few details so we can follow up about a residential standby generator estimate."}
+        Share a few details about your home so we can follow up about a residential standby
+        generator consultation.
       </p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">

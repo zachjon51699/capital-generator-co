@@ -11,7 +11,7 @@ import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "South Louisiana Service Areas | Capital Generator Co.",
   description:
-    "Planned residential generator installation coverage across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
+    "Residential generator installation coverage across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
   path: "/service-areas/",
 });
 
@@ -35,14 +35,14 @@ export default function ServiceAreasPage() {
       />
       <Section>
         <Breadcrumbs items={crumbs} />
-        <Eyebrow className="mt-8">Planned coverage</Eyebrow>
+        <Eyebrow className="mt-8">South Louisiana</Eyebrow>
         <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
           Service areas in South Louisiana
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Greater Baton Rouge is the primary planned market. Secondary planned markets include the
-          Northshore, Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Dots on the
-          map are regions, not offices.
+          Greater Baton Rouge is the primary market. Secondary markets include the Northshore,
+          Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Dots on the map are
+          regions, not offices.
         </p>
       </Section>
       <Section tone="paper">
@@ -68,7 +68,7 @@ export default function ServiceAreasPage() {
           </div>
           <div className="mt-8">
             <h3 className="font-sans text-sm font-bold tracking-[0.14em] text-navy uppercase">
-              Additional planned communities
+              Additional communities
             </h3>
             <p className="mt-2 text-sm text-muted">
               Unique pages will publish when local content is ready. These names are on the

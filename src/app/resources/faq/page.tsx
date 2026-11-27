@@ -10,7 +10,7 @@ import { buildMetadata, breadcrumbJsonLd, faqJsonLd, webPageJsonLd } from "@/lib
 export const metadata = buildMetadata({
   title: "Generator FAQs | Capital Generator Co.",
   description:
-    "Answers about standby generators, sizing, cost, service areas, and Capital Generator Co.’s pre-launch status in South Louisiana.",
+    "Answers about standby generators, sizing, cost, service areas, and working with Capital Generator Co. in South Louisiana.",
   path: "/resources/faq/",
 });
 

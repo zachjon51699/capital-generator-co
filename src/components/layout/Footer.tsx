@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Route } from "next";
 import { Logo } from "@/components/brand/Logo";
 import { footerNav } from "@/config/navigation";
-import { hasEmail, hasPhone, isPrelaunch, site } from "@/config/site";
+import { hasEmail, hasPhone, site } from "@/config/site";
 import { publishedLocations } from "@/content/locations";
 import { TrackedEmail, TrackedTel } from "@/components/analytics/TrackedLink";
 
@@ -13,15 +13,8 @@ export function Footer() {
         <div className="lg:col-span-1">
           <Logo inverted />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/70">
-            Residential standby generator education and planned installation for South
-            Louisiana homes. {site.slogan}.
+            Residential standby generator installation for South Louisiana homes. {site.slogan}.
           </p>
-          {isPrelaunch() ? (
-            <p className="mt-4 text-xs leading-5 text-white/55">
-              Planned services are not currently available. Anticipated launch:{" "}
-              {site.anticipatedLaunch}.
-            </p>
-          ) : null}
         </div>
 
         <div>
@@ -41,7 +34,7 @@ export function Footer() {
 
         <div>
           <h2 className="font-sans text-sm font-semibold tracking-[0.14em] text-white uppercase">
-            Planned service areas
+            Service areas
           </h2>
           <ul className="mt-4 space-y-2 text-sm text-white/75">
             {publishedLocations().map((location) => (
@@ -76,14 +69,14 @@ export function Footer() {
                 <TrackedTel href={site.contact.phoneHref}>{site.contact.phone}</TrackedTel>
               </p>
             ) : (
-              <p>Phone number will be published when operations begin.</p>
+              <p>Use the consultation form to reach us.</p>
             )}
             {hasEmail() ? (
               <p>
                 <TrackedEmail href={`mailto:${site.contact.email}`}>{site.contact.email}</TrackedEmail>
               </p>
             ) : (
-              <p>Use the interest form for now — email is not published yet.</p>
+              <p>Use the consultation form to reach us.</p>
             )}
           </div>
         </div>

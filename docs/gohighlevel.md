@@ -7,7 +7,7 @@ Lead forms `POST` JSON to `/api/lead/`. After validation, rate limiting, and spa
 ```json
 {
   "source": "capital-generator-co-website",
-  "mode": "prelaunch",
+  "mode": "operational",
   "leadType": "interest",
   "page": "/free-consultation/",
   "firstName": "",
@@ -19,7 +19,7 @@ Lead forms `POST` JSON to `/api/lead/`. After validation, rate limiting, and spa
   "fuel": "natural-gas",
   "timeline": "Just researching",
   "comments": "",
-  "tags": ["website", "prelaunch", "south-louisiana"],
+  "tags": ["website", "operational", "south-louisiana"],
   "attribution": {
     "utm_source": "",
     "utm_medium": "",

@@ -12,7 +12,7 @@ import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "About Capital Generator Co.",
   description:
-    "Capital Generator Co. is preparing a residential standby generator practice for South Louisiana. Learn what we will and will not claim before launch.",
+    "Capital Generator Co. serves South Louisiana homeowners considering residential standby generators, with Greater Baton Rouge as the primary market.",
   path: "/about/",
 });
 
@@ -41,9 +41,9 @@ export default function AboutPage() {
           Built for Louisiana homes — without borrowed credentials
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Capital Generator Co. is a planned residential standby generator company serving South
-          Louisiana, with Greater Baton Rouge as the primary market. Anticipated launch:{" "}
-          {site.anticipatedLaunch}.
+          Capital Generator Co. is a residential standby generator company serving South Louisiana,
+          with Greater Baton Rouge as the primary market. Request a free consultation to talk
+          through your home.
         </p>
       </Section>
       <Section tone="paper">
@@ -53,11 +53,11 @@ export default function AboutPage() {
             <p className="mt-4 text-base leading-7 text-muted">
               A home-service practice focused on whole-home and essential-circuit standby
               generators, automatic transfer equipment, and the education homeowners need before
-              they buy. We are collecting interest while we finish the operational foundation.
+              they buy. Request a free consultation and we will follow up about your home.
             </p>
           </div>
           <div>
-            <h2 className="font-display text-3xl text-navy">What this company is not — yet</h2>
+            <h2 className="font-display text-3xl text-navy">What we will not invent</h2>
             <p className="mt-4 text-base leading-7 text-muted">
               We do not advertise a license number, insurance certificate, manufacturer
               authorization, finished job gallery, financing program, warranty, public phone
@@ -80,7 +80,7 @@ export default function AboutPage() {
         </ul>
       </Section>
       <Section>
-        <h2 className="font-display text-3xl text-navy">Anticipated process</h2>
+        <h2 className="font-display text-3xl text-navy">How a typical project is planned</h2>
         <ol className="mt-8 grid gap-6 md:grid-cols-5">
           {installationSteps.map((step) => (
             <li key={step.step}>

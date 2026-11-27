@@ -87,7 +87,7 @@ export function LocationPage({ location }: { location: LocationData }) {
 
       {nearby.length ? (
         <Section tone="paper">
-          <h2 className="font-display text-3xl text-navy">Nearby planned communities</h2>
+          <h2 className="font-display text-3xl text-navy">Nearby communities</h2>
           <div className="mt-6 flex flex-wrap gap-3">
             {nearby.map((item) => (
               <ButtonLink key={item.slug} href={`/service-areas/${item.slug}/`} variant="secondary">

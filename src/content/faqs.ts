@@ -2,19 +2,19 @@ import type { FaqItem } from "@/types/content";
 
 export const homepageFaqs: FaqItem[] = [
   {
-    question: "Is Capital Generator Co. installing generators today?",
+    question: "How do I get started?",
     answer:
-      "Not yet. The company is validating demand and preparing a South Louisiana launch, currently anticipated for January 2027. You can register interest so we can share launch information. That registration is not a contract or a scheduled installation.",
+      "Request a free consultation. Tell us about your home, fuel, and what you want to keep running during an outage. We follow up using the contact details you provide. Submitting the form does not book an installation or require a deposit.",
   },
   {
     question: "Do you currently claim to be licensed, insured, or a factory-authorized dealer?",
     answer:
-      "No. Those claims will appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler at launch. Educational pages about those products are informational and do not mean Capital Generator Co. is an authorized dealer today.",
+      "Those claims appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler. Educational pages about those products do not mean Capital Generator Co. is an authorized dealer today.",
   },
   {
-    question: "What parts of Louisiana do you plan to serve?",
+    question: "What parts of Louisiana do you serve?",
     answer:
-      "The primary planned market is Greater Baton Rouge, with secondary planned coverage across the Northshore, Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Individual city pages distinguish planned communities from any future active service areas.",
+      "The primary market is Greater Baton Rouge, with coverage across the Northshore, Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Individual city pages distinguish published local pages from communities that are still being written.",
   },
   {
     question: "Can you size a generator from my home’s square footage?",
@@ -24,7 +24,7 @@ export const homepageFaqs: FaqItem[] = [
   {
     question: "How much does a whole-home generator cost in Louisiana?",
     answer:
-      "There is no honest single price. Equipment size, fuel, transfer-switch type, gas piping or propane, pad and placement, panel work, and local permitting all move the number. See our installation cost page for the variables, not a fabricated quote.",
+      "There is no honest single price. Equipment size, fuel, transfer-switch type, gas piping or propane, pad and placement, panel work, and local permitting all move the number. See our installation cost page for the variables, then request a consultation for a conversation about your house.",
   },
   {
     question: "Will a standby generator run my air conditioner?",
@@ -35,24 +35,24 @@ export const homepageFaqs: FaqItem[] = [
 
 export const landingFaqs: FaqItem[] = [
   {
-    question: "What happens after I register?",
+    question: "What happens after I submit this form?",
     answer:
-      "We record your contact details and the notes you share about your home. When launch information is ready, we follow up by the methods you consented to. You can ask to be removed at any time.",
+      "We record your contact details and the notes you share about your home. A team member follows up by the methods you consented to. You can ask to be removed at any time.",
   },
   {
     question: "Are you asking for a deposit?",
     answer:
-      "No. Pre-launch registration does not require payment, a contract, or a scheduled site visit.",
+      "No. A consultation request does not require payment, a contract, or a scheduled site visit.",
   },
   {
-    question: "I need a generator before the next hurricane. Can you install one now?",
+    question: "I need a generator before the next hurricane. Can you help?",
     answer:
-      "Capital Generator Co. is not offering installation yet. If you need work immediately, contact a currently licensed Louisiana installer. Our interest list is for homeowners planning ahead of our anticipated 2027 launch.",
+      "Request a consultation now. Standby installation is not a 72-hour project — equipment, fuel, electrical work, and permits take calendar time — so starting the conversation early is the useful move.",
   },
   {
     question: "Do you serve my city?",
     answer:
-      "If your ZIP is in Greater Baton Rouge, the Northshore, Greater New Orleans, Lafayette, Houma, Thibodaux, or nearby communities listed on our service areas page, you are in the planned coverage map. Planned is not the same as active.",
+      "If your ZIP is in Greater Baton Rouge, the Northshore, Greater New Orleans, Lafayette, Houma, Thibodaux, or nearby communities listed on our service areas page, you are in the coverage map. Request a consultation and include your city so we can follow up.",
   },
 ];
 
@@ -69,9 +69,9 @@ export const generalFaqs: FaqItem[] = [
       "Neither is universally better. Natural gas can offer long runtime where the utility remains available. Propane is stored on site, which can matter if you do not have a gas meter. The property, not a brand preference, should decide.",
   },
   {
-    question: "How long does installation usually take once a company is operating?",
+    question: "How long does installation usually take?",
     answer:
-      "Industry timelines vary with permitting, utility coordination, equipment lead time, and site conditions. Treat any “installed in a weekend” promise with caution. We will publish Capital Generator Co. timelines only after we are performing the work.",
+      "Timelines vary with permitting, utility coordination, equipment lead time, and site conditions. Treat any “installed in a weekend” promise with caution. We will give you a realistic path after we understand the house.",
   },
   {
     question: "Do standby generators need maintenance?",

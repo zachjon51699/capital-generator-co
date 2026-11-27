@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
-import { ctas, isPrelaunch, site } from "@/config/site";
+import { ctas, site } from "@/config/site";
 import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { homepageFaqs } from "@/content/faqs";
 import { publishedLocations } from "@/content/locations";
@@ -61,11 +61,10 @@ export default function HomePage() {
               {cta.secondary.label}
             </ButtonLink>
           </div>
-          {isPrelaunch() ? (
-            <p className="mt-6 max-w-xl text-sm text-white/70">
-              Planned service — not currently available. Anticipated launch {site.anticipatedLaunch}.
-            </p>
-          ) : null}
+          <p className="mt-6 max-w-xl text-sm text-white/70">
+            Serving homeowners across Greater Baton Rouge and South Louisiana. Request a free
+            consultation to talk through your home, fuel, and backup-power options.
+          </p>
         </div>
       </section>
 
@@ -206,7 +205,7 @@ export default function HomePage() {
           <article className="bg-white p-6">
             <h3 className="font-sans text-lg font-bold text-navy">Regional on purpose</h3>
             <p className="mt-3 text-sm leading-6 text-muted">
-              Greater Baton Rouge is the primary planned market, with secondary planned coverage
+              Greater Baton Rouge is the primary market, with secondary coverage
               across the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.
             </p>
           </article>
@@ -214,8 +213,8 @@ export default function HomePage() {
       </Section>
 
       <Section>
-        <Eyebrow>Anticipated installation process</Eyebrow>
-        <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">Five steps, once operations begin</h2>
+        <Eyebrow>Installation process</Eyebrow>
+        <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">Five steps from consultation to startup</h2>
         <ol className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-5">
           {installationSteps.map((step) => (
             <li key={step.step} className="border-t border-line pt-5">
@@ -234,11 +233,12 @@ export default function HomePage() {
           <div>
             <Eyebrow>Service areas</Eyebrow>
             <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">
-              Planned coverage across South Louisiana
+              Service areas across South Louisiana
             </h2>
             <p className="mt-4 text-base leading-7 text-muted">
-              No fake offices. Cities with full local pages are listed first. Additional communities
-              are on the map as planned and will publish when unique content is ready.
+              Greater Baton Rouge is the primary market, with coverage across the Northshore, New
+              Orleans, Lafayette, Houma, and Thibodaux. Cities with full local pages are listed
+              first. Additional communities publish as unique content is ready.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
               {publishedLocations().map((location) => (

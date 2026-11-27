@@ -59,8 +59,8 @@ export const services: ServicePage[] = [
       {
         heading: "How Capital Generator Co. approaches this",
         paragraphs: [
-          "We are preparing a South Louisiana installation practice focused on residential standby systems. Until operations begin, this page is educational. We will not quote a guaranteed kilowatt size or a turnkey price from a web form.",
-          "When you register interest, tell us the city, fuel situation, and whether cooling the house is non-negotiable. That is enough to start a useful conversation later — not enough to pretend the design is finished.",
+          "We focus on residential standby systems for South Louisiana homes. We will not quote a guaranteed kilowatt size or a turnkey price from a web form.",
+          "When you request a consultation, tell us the city, fuel situation, and whether cooling the house is non-negotiable. That is enough to start a useful conversation — not enough to pretend the design is finished.",
         ],
       },
     ],
@@ -201,7 +201,7 @@ export const services: ServicePage[] = [
         heading: "Fuel and electrical service constrain size",
         paragraphs: [
           "A generator that needs more gas than the meter or propane line can deliver will not make its nameplate kilowatts. A generator larger than the service and transfer equipment can legally connect is also the wrong machine.",
-          "This is why a web form that only asks for square footage cannot finish a size. When Capital Generator Co. is operating, a site and panel review is the honest next step after the interest list.",
+          "This is why a web form that only asks for square footage cannot finish a size. Request a consultation, then a site and panel review is the honest next step.",
         ],
       },
     ],
@@ -274,10 +274,10 @@ export const services: ServicePage[] = [
         ],
       },
       {
-        heading: "How to use this page before we launch",
+        heading: "How to use this page before an estimate",
         paragraphs: [
-          "Use it to collect the facts a future estimator will need: fuel type, panel size if you know it, HVAC count, and photos of the likely pad location. Registering interest with those notes is more useful than asking us to invent a price today.",
-          "If you need a bid this season from a company already operating, hire a currently licensed installer. Capital Generator Co. is not quoting turnkey jobs during pre-launch.",
+          "Use it to collect the facts an estimator will need: fuel type, panel size if you know it, HVAC count, and photos of the likely pad location. Request a consultation with those notes rather than asking us to invent a price from a web form.",
+          "A consultation request is the start of a pricing conversation for your house. It is not a turnkey bid.",
         ],
       },
     ],
@@ -285,7 +285,7 @@ export const services: ServicePage[] = [
       {
         question: "Why won’t you publish a starting price?",
         answer:
-          "Because a starting price without a load and site review becomes a bait number. We would rather explain the cost structure now and price real homes after we are operating.",
+          "Because a starting price without a load and site review becomes a bait number. We would rather explain the cost structure here and price real homes after a consultation.",
       },
       {
         question: "Does financing exist?",
@@ -583,7 +583,7 @@ export const services: ServicePage[] = [
         heading: "What we will not do on this page",
         paragraphs: [
           "We will not diagnose your generator from a photo, claim all brands are equivalent, or promise that your existing ATS will accept a new model. Those are site questions for an operating company.",
-          "If you already have a failed unit and need service now, contact a currently operating, licensed provider. Our interest list can still capture a future replacement conversation.",
+          "If you already have a failed unit, request a consultation and describe the existing equipment. We will follow up about replacement options for that home.",
         ],
       },
     ],
@@ -651,7 +651,7 @@ export const services: ServicePage[] = [
       {
         question: "Should I buy a generator when a storm is three days out?",
         answer:
-          "That is how portable units sell out and untrained people get hurt. Standby installation is not a 72-hour project. The useful time to plan is before the season, which is why our interest list exists now.",
+          "That is how portable units sell out and untrained people get hurt. Standby installation is not a 72-hour project. The useful time to plan is before the season, which is why the consultation form is here now.",
       },
       {
         question: "Will my generator work if the neighborhood floods?",

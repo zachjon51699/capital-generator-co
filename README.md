@@ -4,7 +4,7 @@ Production website for a planned residential standby generator company serving S
 
 - **Stack:** Next.js App Router, TypeScript, Tailwind CSS
 - **Domain:** https://www.capitalgeneratorco.com
-- **Default mode:** pre-launch (interest list, not installation booking)
+- **Default mode:** operational (consultation requests; phone, license, and dealer claims stay off until verified)
 
 ## Scripts
 
@@ -18,7 +18,7 @@ npm start
 
 ## Configuration
 
-Edit `src/config/site.ts` to switch `operatingMode` from `prelaunch` to `operational`, and to fill verified phone, email, address, licensing, manufacturer, and trust flags. Operational CTAs and click-to-call unlock only when those values are present. Do not invent them.
+Edit `src/config/site.ts` to fill verified phone, email, address, licensing, manufacturer, and trust flags. Click-to-call and LocalBusiness schema unlock only when those values are present. Do not invent them.
 
 ## Integrations
 

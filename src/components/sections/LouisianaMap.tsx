@@ -38,8 +38,8 @@ export function LouisianaMap() {
         ))}
       </ul>
       <p className="mt-3 text-xs leading-5 text-muted">
-        Dots mark planned regions, not offices. Capital Generator Co. does not currently list a
-        public address.
+        Dots mark regions, not offices. Capital Generator Co. does not currently list a public
+        address.
       </p>
     </div>
   );

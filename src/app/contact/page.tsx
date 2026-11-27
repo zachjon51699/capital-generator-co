@@ -4,13 +4,13 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { TrackedEmail, TrackedTel } from "@/components/analytics/TrackedLink";
 import { Eyebrow, Section } from "@/components/ui/Section";
-import { hasEmail, hasPhone, isPrelaunch, site } from "@/config/site";
+import { hasEmail, hasPhone, site } from "@/config/site";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Contact Capital Generator Co.",
   description:
-    "Contact Capital Generator Co. about planned residential standby generator installation in South Louisiana. Use the interest form until a public phone and email are published.",
+    "Contact Capital Generator Co. about residential standby generator installation in South Louisiana. Request a free consultation and we will follow up.",
   path: "/contact/",
 });
 
@@ -38,12 +38,12 @@ export default function ContactPage() {
           <div>
             <Eyebrow>Contact</Eyebrow>
             <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-              {isPrelaunch() ? "The form is the front door." : "Request a free estimate."}
+              Request a free consultation.
             </h1>
             <p className="mt-5 text-lg leading-8 text-muted">
-              {isPrelaunch()
-                ? "We have not published a phone number or mailing address. Registering interest is how we hear from you during pre-launch."
-                : "Use the form or the published phone and email to reach the team."}
+              {hasPhone() || hasEmail()
+                ? "Use the form or the published contact details to reach the team."
+                : "Use the form and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               <div>

@@ -1,8 +1,8 @@
 export const installationSteps = [
   {
     step: 1,
-    title: "Share your home and interest",
-    body: "Tell us where the home is, how you currently handle outages, and whether natural gas or propane is available. This is an interest registration during pre-launch, not a booked installation.",
+    title: "Share your home and goals",
+    body: "Tell us where the home is, how you currently handle outages, and whether natural gas or propane is available. A consultation request is the start of the conversation, not a booked installation.",
   },
   {
     step: 2,
@@ -17,7 +17,7 @@ export const installationSteps = [
   {
     step: 4,
     title: "Permit-ready installation",
-    body: "When operations begin, installation is expected to follow a documented permit and inspection path. Capital Generator Co. will not present itself as licensed to perform that work until those credentials are confirmed.",
+    body: "Installation follows a documented permit and inspection path. License and insurance claims appear on this site only after those credentials are confirmed.",
   },
   {
     step: 5,

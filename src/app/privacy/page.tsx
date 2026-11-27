@@ -36,9 +36,8 @@ export default function PrivacyPage() {
           </p>
           <h2>How we use it</h2>
           <p>
-            We use that information to follow up about launch information or, later, about
-            residential generator services you requested, and to operate and improve the site. We
-            do not sell personal information.
+            We use that information to follow up about the residential generator consultation you
+            requested, and to operate and improve the site. We do not sell personal information.
           </p>
           <h2>Processors</h2>
           <p>

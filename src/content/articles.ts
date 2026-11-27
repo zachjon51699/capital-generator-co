@@ -47,7 +47,7 @@ export const articles: Article[] = [
       {
         heading: "How to use this before anyone quotes you",
         paragraphs: [
-          "Write down fuel type, HVAC count, and photos of the likely pad location and the electrical panel. That package is what makes a future estimate real. If you need a number this season, hire a company that is already operating and licensed. Our interest list is not a bid.",
+          "Write down fuel type, HVAC count, and photos of the likely pad location and the electrical panel. That package is what makes an estimate real. Request a consultation with those notes — a web form is not a bid.",
         ],
       },
     ],
@@ -193,7 +193,7 @@ export const articles: Article[] = [
         heading: "Why “buy it on Wednesday, storm on Saturday” fails",
         paragraphs: [
           "Standby installation involves equipment lead time, fuel, electrical work, and permits. It is not a 72-hour retail product. Portable units also sell out and get used badly when everyone shops at once.",
-          "If you are reading this in November 2026 with an eye on 2027, you are on a saner calendar than the week-of shopper. That is the only timing claim we will make.",
+          "If you are reading this before hurricane season, you are on a saner calendar than the week-of shopper. That is the only timing claim we will make.",
         ],
       },
     ],
@@ -452,7 +452,7 @@ export const articles: Article[] = [
         heading: "Name the humans in the plan",
         paragraphs: [
           "Who pulls the permit? Who services the unit next year? Who do you call at 2 a.m. if it does not start? If those answers are blank, you are buying a machine, not a backup-power system.",
-          "During our pre-launch period, Capital Generator Co. cannot be that installer. If you need work now, hire someone who legally can. If you are planning ahead of our anticipated 2027 launch, the interest list is the honest next step.",
+          "Request a free consultation so we can talk through who pulls the permit, who services the unit, and who you call if it does not start. A form submission is the start of that conversation, not a booked install.",
         ],
       },
     ],

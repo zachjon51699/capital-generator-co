@@ -8,7 +8,7 @@ export const regions = [
     id: "baton-rouge",
     name: "Greater Baton Rouge",
     summary:
-      "The primary planned market: East Baton Rouge and neighboring Ascension, Livingston, and West Baton Rouge communities.",
+      "The primary market: East Baton Rouge and neighboring Ascension, Livingston, and West Baton Rouge communities.",
   },
   {
     id: "northshore",
@@ -44,9 +44,9 @@ export const locations: LocationPage[] = [
     region: "Greater Baton Rouge",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
-      "Baton Rouge is Capital Generator Co.’s primary planned market. Capital-city housing ranges from Mid City bungalows and University-area cottages to newer south Baton Rouge and Shenandoah-area homes with large HVAC loads.",
+      "Baton Rouge is Capital Generator Co.’s primary market. Capital-city housing ranges from Mid City bungalows and University-area cottages to newer south Baton Rouge and Shenandoah-area homes with large HVAC loads.",
     weather:
       "East Baton Rouge summers are long, humid, and air-conditioning dependent. Afternoon storms and the Atlantic hurricane season (June 1–November 30) are the outages people remember; winter ice is less common than heat, but still appears some years. Backup power here is usually a cooling and refrigeration conversation, not a furnace conversation.",
     backupBenefits:
@@ -70,17 +70,17 @@ export const locations: LocationPage[] = [
       {
         question: "Do you have a Baton Rouge shop location?",
         answer:
-          "No public office or showroom is listed yet. We will not invent an address. Service-area language on this page describes planned coverage, not a storefront.",
+          "No public office or showroom is listed yet. We will not invent an address. Service-area language on this page describes the Baton Rouge market, not a storefront.",
       },
       {
         question: "Is generator installation currently available in Baton Rouge?",
         answer:
-          "Not from Capital Generator Co. The market is planned. You can join the interest list so we can share launch information.",
+          "Request a free consultation. Include that the home is in Baton Rouge and we will follow up. Submitting the form does not by itself book an installation.",
       },
     ],
     metaTitle: "Generator Installation Baton Rouge, LA | Capital Generator Co.",
     metaDescription:
-      "Planned whole-home and standby generator installation for Baton Rouge. Learn local sizing, heat-driven loads, and permitting questions — no fake office or reviews.",
+      "Whole-home and standby generator installation for Baton Rouge. Learn local sizing, heat-driven loads, and permitting questions — no fake office or reviews.",
   },
   {
     slug: "prairieville-la",
@@ -89,7 +89,7 @@ export const locations: LocationPage[] = [
     region: "Greater Baton Rouge",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Prairieville’s growth along the I-10 corridor means many homes are relatively new, on larger lots, and built around central air. That is a different standby-generator conversation than an older in-town cottage.",
     weather:
@@ -113,12 +113,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is this an active service area?",
         answer:
-          "It is a planned service area. Capital Generator Co. is not scheduling Prairieville installations yet.",
+          "Yes. Request a free consultation and include that the home is in Prairieville. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Prairieville, LA | Capital Generator Co.",
     metaDescription:
-      "Planned standby generator installation for Prairieville and Ascension Parish. Local notes on new-construction loads, HOAs, and parish permitting.",
+      "Standby generator installation for Prairieville and Ascension Parish. Local notes on new-construction loads, HOAs, and parish permitting.",
   },
   {
     slug: "gonzales-la",
@@ -127,7 +127,7 @@ export const locations: LocationPage[] = [
     region: "Greater Baton Rouge",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Gonzales sits at the industrial and residential crossroads of Ascension Parish. Homes range from established in-town streets to newer neighborhoods feeding off Airline Highway and I-10.",
     weather:
@@ -151,12 +151,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is Gonzales currently served?",
         answer:
-          "Gonzales is a planned community on our map, not an active installation territory yet.",
+          "Yes. Request a free consultation and include that the home is in Gonzales. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Gonzales, LA | Capital Generator Co.",
     metaDescription:
-      "Planned home generator installation in Gonzales, LA. Ascension Parish notes on fuel mix, panels, and tropical-weather backup — no invented prices.",
+      "Home generator installation in Gonzales, LA. Ascension Parish notes on fuel mix, panels, and tropical-weather backup — no invented prices.",
   },
   {
     slug: "denham-springs-la",
@@ -165,7 +165,7 @@ export const locations: LocationPage[] = [
     region: "Greater Baton Rouge",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Denham Springs and the Watson/Juban growth areas are Livingston Parish residential markets where flooding history, clay soils, and fast suburban growth all show up in a generator conversation.",
     weather:
@@ -189,12 +189,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is Denham Springs an active service area?",
         answer:
-          "It is planned. Capital Generator Co. is collecting interest, not dispatching crews.",
+          "Yes. Request a free consultation and include that the home is in Denham Springs. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Denham Springs, LA | Capital Generator Co.",
     metaDescription:
-      "Planned standby generator installation in Denham Springs and Livingston Parish, with local notes on flooding, pads, and HVAC-driven sizing.",
+      "Standby generator installation in Denham Springs and Livingston Parish, with local notes on flooding, pads, and HVAC-driven sizing.",
   },
   {
     slug: "covington-la",
@@ -203,7 +203,7 @@ export const locations: LocationPage[] = [
     region: "Northshore and Tangipahoa",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Covington’s oak canopy, mixed historic and new residential streets, and Northshore weather make standby power a trees-and-humidity problem as much as a kilowatt problem.",
     weather:
@@ -222,7 +222,7 @@ export const locations: LocationPage[] = [
       {
         question: "Do you have a Northshore office?",
         answer:
-          "No. We will not list a fake Covington address. This page is a planned coverage description.",
+          "No. We will not list a fake Covington address. This page describes the Covington market, not a storefront.",
       },
       {
         question: "Can a generator sit under oak cover?",
@@ -232,7 +232,7 @@ export const locations: LocationPage[] = [
     ],
     metaTitle: "Generator Installation Covington, LA | Capital Generator Co.",
     metaDescription:
-      "Planned generator installation for Covington and St. Tammany Parish. Local notes on oaks, mixed housing, and Northshore outage patterns.",
+      "Generator installation for Covington and St. Tammany Parish. Local notes on oaks, mixed housing, and Northshore outage patterns.",
   },
   {
     slug: "hammond-la",
@@ -241,9 +241,9 @@ export const locations: LocationPage[] = [
     region: "Northshore and Tangipahoa",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
-      "Hammond sits at the I-12 and I-55 crossroads with a university-town mix of historic streets, student-adjacent rentals, and newer parish growth. Capital Generator Co. treats it as a planned residential market, not a commercial campus business.",
+      "Hammond sits at the I-12 and I-55 crossroads with a university-town mix of historic streets, student-adjacent rentals, and newer parish growth. Capital Generator Co. treats it as a residential market, not a commercial campus business.",
     weather:
       "Tangipahoa Parish takes Gulf heat, heavy rain, and tropical-season wind. I-12 corridor outages can be regional; neighborhood outages can be a single tree. Either way, summer indoor temperatures climb fast without air conditioning.",
     backupBenefits:
@@ -265,12 +265,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is Hammond currently active?",
         answer:
-          "It is a planned service area. Register interest if you want launch information.",
+          "Yes. Request a free consultation and include that the home is in Hammond. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Hammond, LA | Capital Generator Co.",
     metaDescription:
-      "Planned whole-home generator installation in Hammond and Tangipahoa Parish, with local notes on housing mix, fuel, and summer outages.",
+      "Whole-home generator installation in Hammond and Tangipahoa Parish, with local notes on housing mix, fuel, and summer outages.",
   },
   {
     slug: "houma-la",
@@ -279,7 +279,7 @@ export const locations: LocationPage[] = [
     region: "Houma and Thibodaux",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Houma is a coastal-plain city where tropical weather, elevation, and longer restoration times after major Gulf storms shape why homeowners look at standby generators.",
     weather:
@@ -303,12 +303,12 @@ export const locations: LocationPage[] = [
       {
         question: "Are you installing in Houma now?",
         answer:
-          "No. Houma is a planned market on this site.",
+          "Request a free consultation and include that the home is in Houma. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Houma, LA | Capital Generator Co.",
     metaDescription:
-      "Planned standby generator installation in Houma and Terrebonne Parish. Honest notes on tropical weather, elevation, and what backup power cannot do.",
+      "Standby generator installation in Houma and Terrebonne Parish. Honest notes on tropical weather, elevation, and what backup power cannot do.",
   },
   {
     slug: "lafayette-la",
@@ -317,9 +317,9 @@ export const locations: LocationPage[] = [
     region: "Lafayette and Acadiana",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
-      "Lafayette is the planned Acadiana hub on this map: a full-size city with its own utility inside city limits and parish growth in every direction.",
+      "Lafayette is the Acadiana hub on this map: a full-size city with its own utility inside city limits and parish growth in every direction.",
     weather:
       "Acadiana heat is not a milder version of Baton Rouge heat. Summers are long, humidity is high, and air conditioning is how houses stay livable. Tropical weather still arrives from the Gulf; ice is uncommon but not impossible.",
     backupBenefits:
@@ -336,7 +336,7 @@ export const locations: LocationPage[] = [
       {
         question: "Do you already serve Lafayette?",
         answer:
-          "Lafayette is a planned secondary market. Capital Generator Co. is not advertising current Acadiana installations.",
+          "Yes. Request a free consultation and include that the home is in Lafayette. We will follow up.",
       },
       {
         question: "Is LUS approval required?",
@@ -346,7 +346,7 @@ export const locations: LocationPage[] = [
     ],
     metaTitle: "Generator Installation Lafayette, LA | Capital Generator Co.",
     metaDescription:
-      "Planned whole-home generator installation in Lafayette and Acadiana. Local notes on heat, city versus parish utilities, and honest cost variables.",
+      "Whole-home generator installation in Lafayette and Acadiana. Local notes on heat, city versus parish utilities, and honest cost variables.",
   },
   {
     slug: "mandeville-la",
@@ -355,7 +355,7 @@ export const locations: LocationPage[] = [
     region: "Northshore and Tangipahoa",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Mandeville’s lakefront setting, older cottages, and tree-covered streets create a standby-generator project that is as much about wind, oaks, and placement as it is about kilowatts.",
     weather:
@@ -379,12 +379,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is Mandeville active for Capital Generator Co.?",
         answer:
-          "It is planned. Join the interest list for launch information.",
+          "Yes. Request a free consultation and include that the home is in Mandeville. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Mandeville, LA | Capital Generator Co.",
     metaDescription:
-      "Planned standby generator installation in Mandeville, LA. Northshore notes on lakefront lots, oaks, and heat-driven backup power.",
+      "Standby generator installation in Mandeville, LA. Northshore notes on lakefront lots, oaks, and heat-driven backup power.",
   },
   {
     slug: "new-orleans-la",
@@ -393,9 +393,9 @@ export const locations: LocationPage[] = [
     region: "Greater New Orleans",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
-      "New Orleans is a planned secondary market with housing stock that does not behave like a Baton Rouge subdivision: historic wiring, raised homes, tight lots, and a city permitting environment of its own.",
+      "New Orleans is a secondary market with housing stock that does not behave like a Baton Rouge subdivision: historic wiring, raised homes, tight lots, and a city permitting environment of its own.",
     weather:
       "Orleans Parish combines Gulf heat, tropical-season risk, and cloudbursts that flood streets even when the house stays dry. Public history from Katrina in 2005 onward is why residents take outages seriously. A generator still does not replace pumping, levees, or evacuation decisions.",
     backupBenefits:
@@ -412,7 +412,7 @@ export const locations: LocationPage[] = [
       {
         question: "Do you work in every New Orleans neighborhood?",
         answer:
-          "The city is on the planned map. Site access, permitting, and housing type will still decide whether a given lot is a candidate once we operate. We will not pretend every address is identical.",
+          "Request a consultation with the neighborhood and a photo of the likely pad location. Site access, permitting, and housing type still decide whether a given lot is a candidate. We will not pretend every address is identical.",
       },
       {
         question: "Are you a New Orleans licensed contractor today?",
@@ -422,7 +422,7 @@ export const locations: LocationPage[] = [
     ],
     metaTitle: "Generator Installation New Orleans, LA | Capital Generator Co.",
     metaDescription:
-      "Planned home generator installation in New Orleans. Honest notes on historic housing, heat, city permitting, and what backup power cannot solve.",
+      "Home generator installation in New Orleans. Honest notes on historic housing, heat, city permitting, and what backup power cannot solve.",
   },
   {
     slug: "slidell-la",
@@ -431,9 +431,9 @@ export const locations: LocationPage[] = [
     region: "Northshore and Tangipahoa",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
-      "Slidell sits on the eastern Northshore where I-10, wetlands, and pine-and-oak neighborhoods meet. It is a planned Capital Generator Co. market with a different storm story than Covington even though they share a parish.",
+      "Slidell sits on the eastern Northshore where I-10, wetlands, and pine-and-oak neighborhoods meet. It is a Capital Generator Co. market with a different storm story than Covington even though they share a parish.",
     weather:
       "Eastern St. Tammany takes tropical weather, heavy rain, and wind that has historically punished trees and lines — including during Katrina in 2005. Summer heat still makes an outage a cooling emergency within hours.",
     backupBenefits:
@@ -441,7 +441,7 @@ export const locations: LocationPage[] = [
     sizingNotes:
       "Housing ranges from older in-town streets to larger parish lots toward Pearl River. HVAC counts differ. So does fuel: some subdivisions have gas, some will need propane. Size from the panel and the compressors, not from “Slidell houses are about 2,000 square feet.”",
     costFactors:
-      "Drainage, pad elevation, and tree work can show up before the generator does. I-10 corridor growth includes HOA rules similar to other Northshore suburbs. Those constraints belong in the first notes you send with an interest-list form.",
+      "Drainage, pad elevation, and tree work can show up before the generator does. I-10 corridor growth includes HOA rules similar to other Northshore suburbs. Those constraints belong in the first notes you send with a consultation request.",
     permitting:
       "Confirm City of Slidell rules for municipal addresses and St. Tammany Parish rules for unincorporated addresses. " +
       plannedPermitting,
@@ -450,7 +450,7 @@ export const locations: LocationPage[] = [
       {
         question: "Is Slidell served yet?",
         answer:
-          "Slidell is planned, not active. You can register interest for launch information.",
+          "Yes. Request a free consultation and include that the home is in Slidell. We will follow up.",
       },
       {
         question: "Does a generator help with street flooding?",
@@ -460,7 +460,7 @@ export const locations: LocationPage[] = [
     ],
     metaTitle: "Generator Installation Slidell, LA | Capital Generator Co.",
     metaDescription:
-      "Planned standby generator installation in Slidell, LA. Eastern Northshore notes on storms, trees, fuel mix, and honest placement limits.",
+      "Standby generator installation in Slidell, LA. Eastern Northshore notes on storms, trees, fuel mix, and honest placement limits.",
   },
   {
     slug: "thibodaux-la",
@@ -469,7 +469,7 @@ export const locations: LocationPage[] = [
     region: "Houma and Thibodaux",
     published: true,
     indexable: true,
-    status: "planned",
+    status: "active",
     summary:
       "Thibodaux is a Lafourche Parish city with bayou-adjacent neighborhoods, a university presence, and the same tropical-weather planning problem as nearby Houma — without being the same housing stock.",
     weather:
@@ -493,12 +493,12 @@ export const locations: LocationPage[] = [
       {
         question: "Is installation available now?",
         answer:
-          "No. Thibodaux is a planned service area. Register interest if you want launch updates.",
+          "Request a free consultation and include that the home is in Thibodaux. We will follow up.",
       },
     ],
     metaTitle: "Generator Installation Thibodaux, LA | Capital Generator Co.",
     metaDescription:
-      "Planned home generator installation in Thibodaux and Lafourche Parish. Local notes on bayou-country weather, sizing, and pre-launch status.",
+      "Home generator installation in Thibodaux and Lafourche Parish. Local notes on bayou-country weather, sizing, and permitting questions.",
   },
 ];
 

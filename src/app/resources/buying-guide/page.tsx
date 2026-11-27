@@ -40,8 +40,8 @@ export default function BuyingGuidePage() {
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
           Use this as a sequence, not a catalog. Capital Generator Co. plans to represent Generac,
-          Briggs & Stratton, and Kohler at launch. Those pages are educational. We are not an
-          authorized dealer today and are not installing yet.
+          Briggs & Stratton, and Kohler. Those pages are educational. We are not an authorized
+          dealer today. Request a free consultation when you are ready to talk about your home.
         </p>
       </Section>
       <Section tone="paper">

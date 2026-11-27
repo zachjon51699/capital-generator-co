@@ -6,7 +6,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Terms of Use",
-  description: "Terms for using the Capital Generator Co. website, including pre-launch disclosures.",
+  description: "Terms for using the Capital Generator Co. website.",
   path: "/terms/",
 });
 
@@ -25,14 +25,14 @@ export default function TermsPage() {
         <div className="prose-cgc mt-8 max-w-3xl">
           <p>
             By using {site.domain} you agree to these terms. The site provides educational
-            information about residential standby generators and a way to register interest in{" "}
-            {site.name}.
+            information about residential standby generators and a way to request a consultation
+            with {site.name}.
           </p>
-          <h2>No current installation contract</h2>
+          <h2>Form submissions</h2>
           <p>
-            Submitting a form does not create a contract, require a deposit, or schedule
-            installation. Planned services are not currently available. Anticipated launch:{" "}
-            {site.anticipatedLaunch}.
+            Submitting a form does not create a contract, require a deposit, or by itself schedule
+            installation. It requests a follow-up about residential standby generator options for
+            your home.
           </p>
           <h2>No professional advice</h2>
           <p>

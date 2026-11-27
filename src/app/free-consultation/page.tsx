@@ -5,13 +5,13 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow } from "@/components/ui/Section";
 import { landingFaqs } from "@/content/faqs";
-import { isPrelaunch, prelaunchDisclosure, site } from "@/config/site";
+import { prelaunchDisclosure } from "@/config/site";
 import { buildMetadata, faqJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Register Your Interest | Capital Generator Co.",
+  title: "Free Consultation",
   description:
-    "Join the Capital Generator Co. interest list for planned residential standby generator installation in South Louisiana. No contract, deposit, or scheduled install.",
+    "Request a free consultation for residential standby generator installation in South Louisiana. Tell us about your home and we will follow up.",
   path: "/free-consultation/",
 });
 
@@ -21,7 +21,7 @@ export default function FreeConsultationPage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "Register Your Interest",
+            name: "Free Consultation",
             description: metadata.description || "",
             path: "/free-consultation/",
           }),
@@ -39,23 +39,21 @@ export default function FreeConsultationPage() {
             sizes="100vw"
           />
           <div className="relative mx-auto max-w-3xl px-4 py-16 sm:px-6 sm:py-20">
-            <Eyebrow>South Louisiana · Planned launch {site.anticipatedLaunch}</Eyebrow>
+            <Eyebrow>South Louisiana</Eyebrow>
             <h1 className="mt-4 font-display text-4xl text-white sm:text-5xl">
-              {isPrelaunch()
-                ? "Register your interest before the next outage season."
-                : "Request a free consultation."}
+              Request a free consultation.
             </h1>
             <p className="mt-4 text-lg leading-8 text-white/85">
-              Whole-home standby generators for homeowners across Greater Baton Rouge and planned
-              South Louisiana markets. This page collects expressions of interest — not a booked
-              installation.
+              Whole-home standby generators for homeowners across Greater Baton Rouge and South
+              Louisiana. Tell us about your home and we will follow up. Submitting this form does
+              not book an installation or require a deposit.
             </p>
           </div>
         </div>
 
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
-            <h2 className="font-display text-3xl text-navy">Why homeowners are getting on the list</h2>
+            <h2 className="font-display text-3xl text-navy">Why homeowners request a consultation</h2>
             <ul className="mt-6 space-y-4 text-sm leading-6 text-muted">
               <li>
                 <strong className="text-navy">Automatic backup, not cords.</strong> Standby systems
@@ -66,13 +64,13 @@ export default function FreeConsultationPage() {
                 Louisiana air conditioning is treated as a load, not a footnote.
               </li>
               <li>
-                <strong className="text-navy">Geography that matches the house.</strong> Planned
-                coverage includes Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and
+                <strong className="text-navy">Geography that matches the house.</strong> Coverage
+                includes Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and
                 Thibodaux.
               </li>
               <li>
-                <strong className="text-navy">No deposit to register.</strong> Joining the list does
-                not create a contract.
+                <strong className="text-navy">No deposit to get started.</strong> A consultation
+                request does not create a contract.
               </li>
             </ul>
             <p className="mt-6 text-xs leading-5 text-muted">{prelaunchDisclosure}</p>
