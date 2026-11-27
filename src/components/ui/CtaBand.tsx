@@ -5,21 +5,30 @@ import { Eyebrow } from "@/components/ui/Section";
 export function CtaBand({
   title = "Be Prepared Before the Next Power Outage.",
   leadType = "interest",
+  withBackground = true,
 }: {
   title?: string;
   leadType?: string;
+  withBackground?: boolean;
 }) {
   return (
-    <section id="register" className="relative overflow-hidden bg-navy">
-      <Image
-        src="/images/hero-standby-louisiana-home.jpg"
-        alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
-        fill
-        priority
-        className="object-cover"
-        sizes="100vw"
-      />
-      <div className="absolute inset-0 bg-navy/70" />
+    <section
+      id="register"
+      className={withBackground ? "relative overflow-hidden bg-navy" : "relative"}
+    >
+      {withBackground ? (
+        <>
+          <Image
+            src="/images/hero-standby-louisiana-home.jpg"
+            alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
+            fill
+            priority
+            className="object-cover"
+            sizes="100vw"
+          />
+          <div className="absolute inset-0 bg-navy/70" />
+        </>
+      ) : null}
       <div className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
         <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
           <div>

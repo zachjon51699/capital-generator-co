@@ -9,9 +9,11 @@ import { CtaBand } from "@/components/ui/CtaBand";
 export function SiteShell({
   children,
   minimal = false,
+  showLeadForm = true,
 }: {
   children: React.ReactNode;
   minimal?: boolean;
+  showLeadForm?: boolean;
 }) {
   return (
     <>
@@ -27,7 +29,7 @@ export function SiteShell({
         </Suspense>
       )}
       <div id="main" className="pb-24 md:pb-0">
-        <CtaBand leadType="page-top" />
+        {showLeadForm ? <CtaBand leadType="page-top" /> : null}
         {children}
       </div>
       {minimal ? null : <Footer />}
