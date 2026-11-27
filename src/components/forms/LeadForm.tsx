@@ -50,15 +50,27 @@ export function LeadForm({
 
     const form = event.currentTarget;
     const data = new FormData(form);
+    const firstName = String(data.get("firstName") ?? "").trim();
+    const lastName = String(data.get("lastName") ?? "").trim();
+    const phone = String(data.get("phone") ?? "").trim();
+    const email = String(data.get("email") ?? "").trim();
+    const zip = String(data.get("zip") ?? "").trim();
+
+    if (!firstName || !lastName || !phone || !email || !zip) {
+      setStatus("error");
+      setError("First name, last name, phone, email, and ZIP code are required.");
+      return;
+    }
+
       const attribution = readAttribution();
       const page = window.location.pathname;
 
       const payload = {
-        firstName: String(data.get("firstName") ?? ""),
-        lastName: String(data.get("lastName") ?? ""),
-        phone: String(data.get("phone") ?? ""),
-        email: String(data.get("email") ?? ""),
-        zip: String(data.get("zip") ?? ""),
+        firstName,
+        lastName,
+        phone,
+        email,
+        zip,
         squareFootage: String(data.get("squareFootage") ?? ""),
         fuel: String(data.get("fuel") ?? ""),
         timeline: String(data.get("timeline") ?? ""),
@@ -110,7 +122,6 @@ export function LeadForm({
       id={id}
       onSubmit={onSubmit}
       className={cn("border border-line bg-white p-6 sm:p-8", className)}
-      noValidate
     >
       <h2 className="font-display text-2xl text-navy sm:text-3xl">{copy.formTitle}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">
@@ -120,24 +131,62 @@ export function LeadForm({
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <label className="block text-sm font-semibold text-navy">
-          First name
-          <input className={cn(fieldClass, "mt-1")} name="firstName" autoComplete="given-name" required />
+          First name{" "}
+          <span className="font-normal text-muted">(required)</span>
+          <input
+            className={cn(fieldClass, "mt-1")}
+            name="firstName"
+            autoComplete="given-name"
+            required
+            aria-required="true"
+          />
         </label>
         <label className="block text-sm font-semibold text-navy">
-          Last name
-          <input className={cn(fieldClass, "mt-1")} name="lastName" autoComplete="family-name" required />
+          Last name{" "}
+          <span className="font-normal text-muted">(required)</span>
+          <input
+            className={cn(fieldClass, "mt-1")}
+            name="lastName"
+            autoComplete="family-name"
+            required
+            aria-required="true"
+          />
         </label>
         <label className="block text-sm font-semibold text-navy">
-          Phone
-          <input className={cn(fieldClass, "mt-1")} name="phone" type="tel" autoComplete="tel" required />
+          Phone{" "}
+          <span className="font-normal text-muted">(required)</span>
+          <input
+            className={cn(fieldClass, "mt-1")}
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            required
+            aria-required="true"
+          />
         </label>
         <label className="block text-sm font-semibold text-navy">
-          Email
-          <input className={cn(fieldClass, "mt-1")} name="email" type="email" autoComplete="email" required />
+          Email{" "}
+          <span className="font-normal text-muted">(required)</span>
+          <input
+            className={cn(fieldClass, "mt-1")}
+            name="email"
+            type="email"
+            autoComplete="email"
+            required
+            aria-required="true"
+          />
         </label>
         <label className="block text-sm font-semibold text-navy">
-          ZIP code
-          <input className={cn(fieldClass, "mt-1")} name="zip" inputMode="numeric" autoComplete="postal-code" required />
+          ZIP code{" "}
+          <span className="font-normal text-muted">(required)</span>
+          <input
+            className={cn(fieldClass, "mt-1")}
+            name="zip"
+            inputMode="numeric"
+            autoComplete="postal-code"
+            required
+            aria-required="true"
+          />
         </label>
         <label className="block text-sm font-semibold text-navy">
           Home square footage <span className="font-normal text-muted">(optional)</span>

@@ -81,8 +81,11 @@ export async function POST(request: Request) {
   const fuel = clampText(body.fuel ?? "", 32);
   const timeline = clampText(body.timeline ?? "", 40);
 
-  if (!firstName || !lastName) {
-    return NextResponse.json({ ok: false, error: "Please enter your first and last name." }, { status: 400 });
+  if (!firstName || !lastName || !phone || !email || !zip) {
+    return NextResponse.json(
+      { ok: false, error: "First name, last name, phone, email, and ZIP code are required." },
+      { status: 400 },
+    );
   }
   if (!isValidUsPhone(phone)) {
     return NextResponse.json({ ok: false, error: "Please enter a valid U.S. phone number." }, { status: 400 });
