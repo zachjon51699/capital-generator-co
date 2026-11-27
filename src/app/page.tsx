@@ -3,7 +3,6 @@ import { SiteShell } from "@/components/layout/SiteShell";
 import { LouisianaMap } from "@/components/sections/LouisianaMap";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
-import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { ctas, site } from "@/config/site";
@@ -25,7 +24,7 @@ export default function HomePage() {
   const cta = ctas();
 
   return (
-    <SiteShell showLeadForm={false}>
+    <SiteShell>
       <JsonLd
         data={[
           webPageJsonLd({
@@ -36,7 +35,7 @@ export default function HomePage() {
           faqJsonLd(homepageFaqs),
         ]}
       />
-      <section className="relative overflow-hidden bg-navy">
+      <section className="relative min-h-[34rem] overflow-hidden bg-navy sm:min-h-[40rem]">
         <Image
           src="/images/hero-standby-louisiana-home.jpg"
           alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
@@ -66,7 +65,6 @@ export default function HomePage() {
             consultation to talk through your home, fuel, and backup-power options.
           </p>
         </div>
-        <CtaBand withBackground={false} leadType="page-top" />
       </section>
 
       <Section>
