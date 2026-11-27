@@ -2,8 +2,8 @@ import Image from "next/image";
 import { SiteShell } from "@/components/layout/SiteShell";
 import { LouisianaMap } from "@/components/sections/LouisianaMap";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { LeadForm } from "@/components/forms/LeadForm";
 import { ButtonLink } from "@/components/ui/Button";
+import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { ctas, site } from "@/config/site";
@@ -36,7 +36,7 @@ export default function HomePage() {
           faqJsonLd(homepageFaqs),
         ]}
       />
-      <section className="relative overflow-hidden bg-navy">
+      <section className="relative min-h-[34rem] overflow-hidden bg-navy sm:min-h-[40rem]">
         <Image
           src="/images/hero-standby-louisiana-home.jpg"
           alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
@@ -46,7 +46,7 @@ export default function HomePage() {
           sizes="100vw"
         />
         <div className="absolute inset-0 bg-navy/70" />
-        <div className="relative mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-14">
+        <div className="relative mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-4 py-16 sm:min-h-[40rem] sm:px-6 sm:py-24">
           <Eyebrow>{site.slogan}</Eyebrow>
           <h1 className="mt-4 max-w-3xl font-display text-4xl text-white sm:text-6xl">
             Reliable Backup Power for Louisiana Homes.
@@ -55,20 +55,20 @@ export default function HomePage() {
             Prepare your home for unexpected power outages with whole-home standby generator
             solutions designed to keep your family comfortable, connected and protected.
           </p>
-          <p className="mt-4 max-w-xl text-sm text-white/70">
-            Serving homeowners across Greater Baton Rouge and South Louisiana. Request a free
-            consultation to talk through your home, fuel, and backup-power options.
-          </p>
-          <div className="mt-8" id="register">
-            <LeadForm leadType="home" compact />
-          </div>
-          <p className="mt-6">
+          <div className="mt-8 flex flex-wrap gap-3">
+            <ButtonLink href="#register">{cta.primary.label}</ButtonLink>
             <ButtonLink href={cta.secondary.href} variant="ghost">
               {cta.secondary.label}
             </ButtonLink>
+          </div>
+          <p className="mt-6 max-w-xl text-sm text-white/70">
+            Serving homeowners across Greater Baton Rouge and South Louisiana. Request a free
+            consultation to talk through your home, fuel, and backup-power options.
           </p>
         </div>
       </section>
+
+      <CtaBand leadType="home" />
 
       <Section>
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
