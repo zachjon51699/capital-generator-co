@@ -9,12 +9,12 @@ export function CtaBand({
   leadType?: string;
 }) {
   return (
-    <Section tone="navy" id="register" compact>
+    <Section tone="paper" id="register">
       <div className="grid items-start gap-10 lg:grid-cols-[0.9fr_1.1fr]">
         <div>
           <Eyebrow>South Louisiana</Eyebrow>
-          <h2 className="mt-3 font-display text-3xl text-white sm:text-4xl">{title}</h2>
-          <p className="mt-4 max-w-lg text-base leading-7 text-white/75">
+          <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">{title}</h2>
+          <p className="mt-4 max-w-lg text-base leading-7 text-muted">
             Request a free consultation for residential standby generator installation. We will
             follow up using the contact details you provide. Submitting the form does not create a
             contract or require a deposit.
