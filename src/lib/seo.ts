@@ -22,7 +22,7 @@ export function buildMetadata({
   const url = absoluteUrl(path);
 
   return {
-    title,
+    title: { absolute: title },
     description,
     alternates: { canonical: url },
     robots: index
