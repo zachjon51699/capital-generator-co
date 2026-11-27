@@ -133,7 +133,7 @@ export const articles: Article[] = [
       {
         heading: "Standby: automatic, permanent, more to install",
         paragraphs: [
-          "A standby generator is set on a pad, fueled by piped natural gas or propane, and connected through transfer equipment. It can start without you. It costs more to put in. It is the product that matches “keep the house living while we are asleep or away.”",
+          "Standby generators are set on a pad, fueled by piped natural gas or propane, and connected through transfer equipment. They can start without you. They cost more to put in. That is the product that matches “keep the house living while we are asleep or away.”",
         ],
       },
       {
@@ -515,7 +515,7 @@ export const articles: Article[] = [
     readMinutes: 7,
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Standby generator enclosure that requires periodic maintenance to start when needed",
-    lede: "A standby generator that is never maintained is a decorative box. The first outage is a poor time to learn that the battery is dead and the oil was never changed.",
+    lede: "Standby generators that are never maintained are decorative boxes. The first outage is a poor time to learn that the battery is dead and the oil was never changed.",
     sections: [
       {
         heading: "Exercise is not maintenance enough",

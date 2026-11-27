@@ -22,14 +22,14 @@ export const installationSteps = [
   {
     step: 5,
     title: "Startup, owner orientation, and maintenance plan",
-    body: "A standby system is not finished at first start. Owners need a clear exercise schedule, who to call, and what the unit will and will not power.",
+    body: "Standby systems are not finished at first start. Owners need a clear exercise schedule, who to call, and what the unit will and will not power.",
   },
 ];
 
 export const benefits = [
   {
     title: "Automatic backup",
-    body: "A standby generator is designed to start and transfer the home without you standing outside with a cord in the rain.",
+    body: "Standby generators are designed to start and transfer the home without you standing outside with a cord in the rain.",
   },
   {
     title: "Comfort through Louisiana heat",

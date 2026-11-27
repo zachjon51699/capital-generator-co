@@ -50,7 +50,7 @@ export const locations: LocationPage[] = [
     weather:
       "East Baton Rouge summers are long, humid, and air-conditioning dependent. Afternoon storms and the Atlantic hurricane season (June 1–November 30) are the outages people remember; winter ice is less common than heat, but still appears some years. Backup power here is usually a cooling and refrigeration conversation, not a furnace conversation.",
     backupBenefits:
-      "A standby system in Baton Rouge is typically asked to keep at least one air conditioner, refrigeration, communications, and medical devices running after Entergy or a cooperative outage. Whole-home coverage is a load-design choice, not a slogan — two-story houses in the south parish with dual HVAC systems are a different problem than a cottage near downtown.",
+      "Standby systems in Baton Rouge are typically asked to keep at least one air conditioner, refrigeration, communications, and medical devices running after Entergy or a cooperative outage. Whole-home coverage is a load-design choice, not a slogan — two-story houses in the south parish with dual HVAC systems are a different problem than a cottage near downtown.",
     sizingNotes:
       "Do not size a Baton Rouge generator by heated square footage. Start with compressor count and tonnage, electric versus gas water heating, and whether the home has a sewage ejector. Many local houses also have pool equipment that should be left off the automatic load unless the generator is built for it.",
     costFactors:

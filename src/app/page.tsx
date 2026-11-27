@@ -96,7 +96,7 @@ export default function HomePage() {
               Standby power that starts without you
             </h2>
             <p className="mt-4 text-base leading-7 text-muted">
-              A portable generator is a tool you operate. A standby generator is a system installed
+              A portable generator is a tool you operate. Standby generators are systems installed
               into the house: outdoor equipment, piped fuel, and an automatic transfer switch that
               isolates the utility before the generator feeds selected circuits.
             </p>

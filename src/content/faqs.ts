@@ -61,7 +61,7 @@ export const generalFaqs: FaqItem[] = [
   {
     question: "What is the difference between a standby generator and a portable generator?",
     answer:
-      "A portable generator is typically moved into place, started by hand, and connected with cords or a manual interlock. A standby generator is a permanently installed outdoor unit that can start automatically and feed selected circuits through a transfer switch.",
+      "A portable generator is typically moved into place, started by hand, and connected with cords or a manual interlock. Standby generators are permanently installed outdoor units that can start automatically and feed selected circuits through a transfer switch.",
   },
   {
     question: "Natural gas or propane — which is better in South Louisiana?",

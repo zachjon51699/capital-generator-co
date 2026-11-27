@@ -91,7 +91,7 @@ export const services: ServicePage[] = [
     metaDescription:
       "Understand how residential standby generators start automatically, use a transfer switch, and differ from portable units for South Louisiana homes.",
     h1: "Residential standby generators, explained",
-    lede: "A standby generator sits outside the home, watches the utility through a transfer switch, and is designed to restore selected circuits automatically when the grid fails.",
+    lede: "Standby generators sit outside the home, watch the utility through a transfer switch, and are designed to restore selected circuits automatically when the grid fails.",
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Close-up of a beige standby generator enclosure on a concrete pad beside a home",
     benefits: [
@@ -120,7 +120,7 @@ export const services: ServicePage[] = [
         heading: "Standby versus portable",
         paragraphs: [
           "Portable generators have a place: short outages, job sites, and homeowners who will manage cords, fuel, and carbon monoxide risk every time. They are not a substitute for a standby system if you want automatic restoration and a cleaner electrical connection.",
-          "Portable units also create the most common safety failures we want homeowners to avoid: running a gasoline engine in a garage, backfeeding a dryer outlet, and using indoor-rated cords in standing water. A standby installation is designed to keep the engine outdoors and the transfer legal.",
+          "Portable units also create the most common safety failures we want homeowners to avoid: running a gasoline engine in a garage, backfeeding a dryer outlet, and using indoor-rated cords in standing water. Standby installation is designed to keep the engine outdoors and the transfer legal.",
         ],
       },
       {
@@ -614,7 +614,7 @@ export const services: ServicePage[] = [
     metaDescription:
       "How standby generators fit a South Louisiana hurricane plan — and what they cannot replace. Preparedness guidance with no fake storm guarantees.",
     h1: "Hurricane preparedness and backup power",
-    lede: "A standby generator is one piece of a hurricane plan, not the plan. It can keep a habitable house running after the wind passes. It cannot stop flooding, downed oaks, or a late evacuation.",
+    lede: "Standby generators are one piece of a hurricane plan, not the plan. They can keep a habitable house running after the wind passes. They cannot stop flooding, downed oaks, or a late evacuation.",
     image: "/images/louisiana-storm-sky.jpg",
     imageAlt: "Dark storm clouds over a South Louisiana neighborhood of brick homes and live oaks",
     benefits: [
