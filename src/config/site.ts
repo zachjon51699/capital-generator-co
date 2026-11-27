@@ -57,9 +57,9 @@ export const site = {
   announcement: {
     enabled: true,
     prelaunch:
-      "Request a free consultation for whole-home standby generators across South Louisiana.",
+      "Request a free consultation for whole-home generator installation across South Louisiana.",
     operational:
-      "Request a free consultation for whole-home standby generators across South Louisiana.",
+      "Request a free consultation for whole-home generator installation across South Louisiana.",
   },
   analytics: {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "",

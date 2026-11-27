@@ -12,7 +12,7 @@ import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "About Capital Generator Co.",
   description:
-    "Capital Generator Co. serves South Louisiana homeowners considering residential standby generators, with Greater Baton Rouge as the primary market.",
+    "Capital Generator Co. offers whole-home generator installation consultations for South Louisiana homeowners, with Greater Baton Rouge as the primary market.",
   path: "/about/",
 });
 
@@ -41,9 +41,9 @@ export default function AboutPage() {
           Built for Louisiana homes — without borrowed credentials
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Capital Generator Co. is a residential standby generator company serving South Louisiana,
-          with Greater Baton Rouge as the primary market. Request a free consultation to talk
-          through your home.
+          Capital Generator Co. consults on whole-home generator installation for South Louisiana
+          homeowners, with Greater Baton Rouge as the primary market. Request a free consultation to
+          talk through your home.
         </p>
       </Section>
       <CtaBand leadType="about" />

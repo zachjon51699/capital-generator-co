@@ -6,11 +6,11 @@ export const services: ServicePage[] = [
     path: "/generators/whole-home/",
     navGroup: "generators",
     title: "Whole-home generators",
-    metaTitle: "Whole-Home Generators in Louisiana | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation in Louisiana | Capital Generator Co.",
     metaDescription:
-      "Learn how whole-home standby generators keep South Louisiana houses powered through outages, including HVAC, fuel choices, and what “whole-home” actually covers.",
-    h1: "Whole-home generators for Louisiana houses",
-    lede: "A whole-home generator is a permanently installed standby system designed to carry the circuits you actually live on — lights, refrigeration, communications, and, when sized correctly, air conditioning — after utility power fails.",
+      "Whole-home generator installation for South Louisiana houses — how standby systems cover HVAC, fuel choices, and what “whole-home” actually means.",
+    h1: "Whole-home generator installation for Louisiana homes",
+    lede: "Whole-home generator installation is a permanently installed standby system designed to carry the circuits you actually live on — lights, refrigeration, communications, and, when sized correctly, air conditioning — after utility power fails.",
     image: "/images/hero-standby-louisiana-home.jpg",
     imageAlt:
       "Beige residential standby generator on a concrete pad beside a brick Louisiana home with live oaks",
@@ -424,11 +424,11 @@ export const services: ServicePage[] = [
     path: "/services/residential-installation/",
     navGroup: "services",
     title: "Residential generator installation",
-    metaTitle: "Residential Generator Installation Louisiana | Capital Generator Co.",
+    metaTitle: "Residential Whole-Home Generator Installation | Capital Generator Co.",
     metaDescription:
-      "How Capital Generator Co. plans to approach residential standby generator installation in South Louisiana — from load review to permitting — without unverified contractor claims.",
-    h1: "Residential standby generator installation",
-    lede: "Installation is the difference between owning a generator and actually having backup power. Capital Generator Co. is preparing that service for South Louisiana homeowners; it is not offered yet.",
+      "Whole-home generator installation for South Louisiana homes — how Capital Generator Co. approaches load review, fuel, placement, and permitting without unverified contractor claims.",
+    h1: "Residential whole-home generator installation",
+    lede: "Installation is the difference between owning a generator and actually having backup power. Capital Generator Co. consults with South Louisiana homeowners on whole-home generator installation — from load review to permitting.",
     image: "/images/louisiana-raised-home.jpg",
     imageAlt: "Raised Louisiana home where generator placement, elevation, and clearances must be planned",
     benefits: [

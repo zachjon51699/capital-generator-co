@@ -15,7 +15,7 @@ export function CtaBand({
           <Eyebrow>South Louisiana</Eyebrow>
           <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">{title}</h2>
           <p className="mt-4 max-w-lg text-base leading-7 text-muted">
-            Request a free consultation for residential standby generator installation. We will
+              Request a free consultation for whole-home generator installation. We will
             follow up using the contact details you provide. Submitting the form does not create a
             contract or require a deposit.
           </p>

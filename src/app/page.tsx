@@ -15,9 +15,9 @@ import { faqJsonLd, webPageJsonLd } from "@/lib/seo";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Whole Home Generator Installation Louisiana | Capital Generator Co.",
+  title: "Whole-Home Generator Installation in Louisiana | Capital Generator Co.",
   description:
-    "Explore whole-home standby generator solutions for South Louisiana. Learn about generator sizing, installation costs and backup power options with Capital Generator Co.",
+    "Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with Capital Generator Co.",
   path: "/",
 });
 
@@ -29,7 +29,7 @@ export default function HomePage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "Whole Home Generator Installation Louisiana",
+            name: "Whole-Home Generator Installation in Louisiana",
             description: metadata.description || "",
             path: "/",
           }),
@@ -39,7 +39,7 @@ export default function HomePage() {
       <section className="relative min-h-[34rem] overflow-hidden bg-navy sm:min-h-[40rem]">
         <Image
           src="/images/hero-standby-louisiana-home.jpg"
-          alt="Residential standby generator on a concrete pad beside a brick Louisiana home with live oaks"
+          alt="Whole-home generator installation: a residential standby generator on a concrete pad beside a brick Louisiana home"
           fill
           priority
           className="object-cover"
@@ -49,11 +49,12 @@ export default function HomePage() {
         <div className="relative mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-4 py-16 sm:min-h-[40rem] sm:px-6 sm:py-24">
           <Eyebrow>{site.slogan}</Eyebrow>
           <h1 className="mt-4 max-w-3xl font-display text-4xl text-white sm:text-6xl">
-            Reliable Backup Power for Louisiana Homes.
+            Whole-Home Generator Installation for Louisiana Homes.
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-white/85">
-            Prepare your home for unexpected power outages with whole-home standby generator
-            solutions designed to keep your family comfortable, connected and protected.
+            Whole-home generator installation for unexpected outages — standby systems designed to
+            keep your family comfortable, connected, and protected through South Louisiana heat and
+            storms.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <ButtonLink href="#register">{cta.primary.label}</ButtonLink>
@@ -95,12 +96,12 @@ export default function HomePage() {
           <div>
             <Eyebrow>Whole-home solutions</Eyebrow>
             <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">
-              Standby power that starts without you
+              Whole-home generator installation that starts without you
             </h2>
             <p className="mt-4 text-base leading-7 text-muted">
-              A portable generator is a tool you operate. Standby generators are systems installed
-              into the house: outdoor equipment, piped fuel, and an automatic transfer switch that
-              isolates the utility before the generator feeds selected circuits.
+              A portable generator is a tool you operate. Whole-home generator installation is a
+              standby system built into the house: outdoor equipment, piped fuel, and an automatic
+              transfer switch that isolates the utility before the generator feeds selected circuits.
             </p>
             <ul className="mt-5 space-y-2 text-sm leading-6 text-muted">
               <li>Automatic startup after the transfer switch sees a utility outage.</li>

@@ -21,14 +21,17 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "Whole Home Generator Installation Louisiana | Capital Generator Co.",
+    default: "Whole-Home Generator Installation in Louisiana | Capital Generator Co.",
     template: "%s | Capital Generator Co.",
   },
   description:
-    "Explore whole-home standby generator solutions for South Louisiana. Learn about generator sizing, installation costs and backup power options with Capital Generator Co.",
+    "Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with Capital Generator Co.",
   applicationName: site.name,
-  keywords: [
+    keywords: [
+    "whole home generator installation",
+    "whole-home generator installation Louisiana",
     "generator installation Louisiana",
+    "standby generator installation",
     "whole-home generators Baton Rouge",
     "standby generators Louisiana",
     "residential generator installation",

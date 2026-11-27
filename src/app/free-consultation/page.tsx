@@ -9,7 +9,7 @@ import { buildMetadata, faqJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Free Consultation",
   description:
-    "Request a free consultation for residential standby generator installation in South Louisiana. Tell us about your home and we will follow up.",
+    "Request a free consultation for whole-home generator installation in South Louisiana. Tell us about your home and we will follow up.",
   path: "/free-consultation/",
 });
 
@@ -32,7 +32,7 @@ export default function FreeConsultationPage() {
             Request a free consultation.
           </h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
-            Whole-home standby generators for homeowners across Greater Baton Rouge and South
+            Whole-home generator installation for homeowners across Greater Baton Rouge and South
             Louisiana. Use the form below — we will follow up. Submitting this form does not book
             an installation or require a deposit.
           </p>

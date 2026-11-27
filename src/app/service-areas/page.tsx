@@ -9,9 +9,9 @@ import { locationsByRegion } from "@/content/locations";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "South Louisiana Service Areas | Capital Generator Co.",
+  title: "Whole-Home Generator Installation Service Areas | Capital Generator Co.",
   description:
-    "Residential generator installation coverage across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
+    "Whole-home generator installation across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
   path: "/service-areas/",
 });
 
@@ -26,7 +26,7 @@ export default function ServiceAreasPage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "South Louisiana Service Areas",
+            name: "Whole-Home Generator Installation Service Areas",
             description: metadata.description || "",
             path: "/service-areas/",
           }),
@@ -37,12 +37,12 @@ export default function ServiceAreasPage() {
         <Breadcrumbs items={crumbs} />
         <Eyebrow className="mt-8">South Louisiana</Eyebrow>
         <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-          Service areas in South Louisiana
+          Whole-home generator installation across South Louisiana
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Greater Baton Rouge is the primary market. Secondary markets include the Northshore,
-          Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Dots on the map are
-          regions, not offices.
+          Greater Baton Rouge is the primary market for whole-home generator installation. Secondary
+          markets include the Northshore, Greater New Orleans, Lafayette and Acadiana, and
+          Houma–Thibodaux. Dots on the map are regions, not offices.
         </p>
       </Section>
       <CtaBand leadType="service-areas" />

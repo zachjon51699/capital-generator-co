@@ -19,7 +19,7 @@ export const primaryNav: NavItem[] = [
       {
         label: "Whole-Home Generators",
         href: "/generators/whole-home/",
-        description: "Keep essential and whole-home circuits powered during an outage.",
+        description: "Whole-home generator installation for Louisiana houses.",
       },
       {
         label: "Standby Generators",
@@ -107,7 +107,7 @@ export const primaryNav: NavItem[] = [
 
 export const footerNav = {
   explore: [
-    { label: "Whole-home generators", href: "/generators/whole-home/" },
+    { label: "Whole-home generator installation", href: "/generators/whole-home/" },
     { label: "Standby generators", href: "/generators/standby/" },
     { label: "Generator sizing", href: "/generators/sizing/" },
     { label: "Installation cost", href: "/generators/installation-cost/" },

@@ -116,7 +116,7 @@ export function serviceJsonLd(input: {
     url: absoluteUrl(input.path),
     provider: { "@type": "Organization", name: site.name, url: site.domain },
     areaServed: { "@type": "AdministrativeArea", name: "South Louisiana" },
-    serviceType: "Residential standby generator installation",
+    serviceType: "Whole-home generator installation",
   };
 }
 

@@ -10,7 +10,7 @@ import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Contact Capital Generator Co.",
   description:
-    "Contact Capital Generator Co. about residential standby generator installation in South Louisiana. Request a free consultation and we will follow up.",
+    "Contact Capital Generator Co. about whole-home generator installation in South Louisiana. Request a free consultation and we will follow up.",
   path: "/contact/",
 });
 

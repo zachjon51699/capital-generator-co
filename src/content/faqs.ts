@@ -2,6 +2,11 @@ import type { FaqItem } from "@/types/content";
 
 export const homepageFaqs: FaqItem[] = [
   {
+    question: "Do you install whole-home generators in Louisiana?",
+    answer:
+      "Yes. Capital Generator Co. consults with South Louisiana homeowners on whole-home generator installation — standby equipment, transfer switches, fuel, and sizing. Request a free consultation. License, insurance, and manufacturer-authorization claims appear on this site only after they are independently verified.",
+  },
+  {
     question: "How do I get started?",
     answer:
       "Request a free consultation. Tell us about your home, fuel, and what you want to keep running during an outage. We follow up using the contact details you provide. Submitting the form does not book an installation or require a deposit.",

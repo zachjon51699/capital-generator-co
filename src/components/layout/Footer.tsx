@@ -13,7 +13,7 @@ export function Footer() {
         <div className="lg:col-span-1">
           <Logo inverted />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/70">
-            Residential standby generator installation for South Louisiana homes. {site.slogan}.
+            Whole-home generator installation for South Louisiana homes. {site.slogan}.
           </p>
         </div>
 

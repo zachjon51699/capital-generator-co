@@ -27,7 +27,7 @@ export function LocationPage({ location }: { location: LocationData }) {
         data={[
           webPageJsonLd({ name: location.metaTitle, description: location.metaDescription, path }),
           serviceJsonLd({
-            name: `Residential generator installation in ${location.name}`,
+            name: `Whole-home generator installation in ${location.name}`,
             description: location.metaDescription,
             path,
           }),
@@ -41,7 +41,7 @@ export function LocationPage({ location }: { location: LocationData }) {
           {location.status === "planned" ? "Planned service area" : "Service area"} · {location.parish}
         </Eyebrow>
         <h1 className="mt-3 max-w-4xl font-display text-4xl text-navy sm:text-5xl">
-          Generator installation in {location.name}, Louisiana
+          Whole-home generator installation in {location.name}, Louisiana
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">{location.summary}</p>
         <div className="mt-6 inline-block border border-line bg-paper px-4 py-2 text-sm text-navy">
