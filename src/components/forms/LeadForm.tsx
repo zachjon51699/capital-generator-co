@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
-import { ctas, prelaunchDisclosure } from "@/config/site";
+import { ctas, prelaunchDisclosure, site } from "@/config/site";
 import { readAttribution, trackLeadSubmit } from "@/lib/analytics";
 import { buttonClass } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
@@ -236,7 +236,7 @@ export function LeadForm({
           required
         />
         <span>
-          I agree to be contacted by Capital Generator Co. by phone, email, or text about this
+          I agree to be contacted by {site.name} by phone, email, or text about this
           request. Message and data rates may apply. This is not a contract. See our{" "}
           <Link href="/privacy/" className="font-semibold text-navy underline">
             Privacy Policy

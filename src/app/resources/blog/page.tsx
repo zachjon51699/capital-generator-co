@@ -9,7 +9,7 @@ import { articleCategories, articles } from "@/content/articles";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Generator Guides for Louisiana Homeowners | Capital Generator Co.",
+  title: "Generator Guides for Louisiana Homeowners | Capitol Generators",
   description:
     "Educational articles on whole-home generator cost, sizing, fuel, hurricane prep, transfer switches, and maintenance for South Louisiana homeowners.",
   path: "/resources/blog/",

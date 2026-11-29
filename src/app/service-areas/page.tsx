@@ -9,7 +9,7 @@ import { locationsByRegion } from "@/content/locations";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Whole-Home Generator Installation Service Areas | Capital Generator Co.",
+  title: "Whole-Home Generator Installation Service Areas | Capitol Generators",
   description:
     "Whole-home generator installation across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
   path: "/service-areas/",

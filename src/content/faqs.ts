@@ -4,7 +4,7 @@ export const homepageFaqs: FaqItem[] = [
   {
     question: "Do you install whole-home generators in Louisiana?",
     answer:
-      "Yes. Capital Generator Co. consults with South Louisiana homeowners on whole-home generator installation — standby equipment, transfer switches, fuel, and sizing. Request a free consultation. License, insurance, and manufacturer-authorization claims appear on this site only after they are independently verified.",
+      "Yes. Capitol Generators consults with South Louisiana homeowners on whole-home generator installation — standby equipment, transfer switches, fuel, and sizing. Request a free consultation. License, insurance, and manufacturer-authorization claims appear on this site only after they are independently verified.",
   },
   {
     question: "How do I get started?",
@@ -14,7 +14,7 @@ export const homepageFaqs: FaqItem[] = [
   {
     question: "Do you currently claim to be licensed, insured, or a factory-authorized dealer?",
     answer:
-      "Those claims appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler. Educational pages about those products do not mean Capital Generator Co. is an authorized dealer today.",
+      "Those claims appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler. Educational pages about those products do not mean Capitol Generators is an authorized dealer today.",
   },
   {
     question: "What parts of Louisiana do you serve?",

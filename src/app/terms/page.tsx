@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Terms of Use",
-  description: "Terms for using the Capital Generator Co. website.",
+  description: "Terms for using the Capitol Generators website.",
   path: "/terms/",
 });
 

@@ -7,7 +7,7 @@ import { Eyebrow, Section } from "@/components/ui/Section";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Home Standby Generator Buying Guide | Capital Generator Co.",
+  title: "Home Standby Generator Buying Guide | Capitol Generators",
   description:
     "A practical buying guide for Louisiana homeowners considering a whole-home standby generator: loads, fuel, placement, cost factors, and what to ignore.",
   path: "/resources/buying-guide/",
@@ -39,7 +39,7 @@ export default function BuyingGuidePage() {
           Generator buying guide for South Louisiana homes
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Use this as a sequence, not a catalog. Capital Generator Co. plans to represent Generac,
+          Use this as a sequence, not a catalog. Capitol Generators plans to represent Generac,
           Briggs & Stratton, and Kohler. Those pages are educational. We are not an authorized
           dealer today. Request a free consultation when you are ready to talk about your home.
         </p>

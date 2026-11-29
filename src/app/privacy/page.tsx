@@ -7,7 +7,7 @@ import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
   title: "Privacy Policy",
-  description: "How Capital Generator Co. collects and uses information submitted through this website.",
+  description: "How Capitol Generators collects and uses information submitted through this website.",
   path: "/privacy/",
 });
 

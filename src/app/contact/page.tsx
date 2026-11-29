@@ -8,9 +8,9 @@ import { hasEmail, hasPhone, site } from "@/config/site";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Contact Capital Generator Co.",
+  title: "Contact Capitol Generators",
   description:
-    "Contact Capital Generator Co. about whole-home generator installation in South Louisiana. Request a free consultation and we will follow up.",
+    "Contact Capitol Generators about whole-home generator installation in South Louisiana. Request a free consultation and we will follow up.",
   path: "/contact/",
 });
 
@@ -25,7 +25,7 @@ export default function ContactPage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "Contact Capital Generator Co.",
+            name: "Contact Capitol Generators",
             description: metadata.description || "",
             path: "/contact/",
           }),

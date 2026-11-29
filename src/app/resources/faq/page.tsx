@@ -8,9 +8,9 @@ import { generalFaqs } from "@/content/faqs";
 import { buildMetadata, breadcrumbJsonLd, faqJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Generator FAQs | Capital Generator Co.",
+  title: "Generator FAQs | Capitol Generators",
   description:
-    "Answers about standby generators, sizing, cost, service areas, and working with Capital Generator Co. in South Louisiana.",
+    "Answers about standby generators, sizing, cost, service areas, and working with Capitol Generators in South Louisiana.",
   path: "/resources/faq/",
 });
 

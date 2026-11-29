@@ -1,7 +1,7 @@
 import type { LocationPage } from "@/types/content";
 
 const plannedPermitting =
-  "Standby generator projects typically need electrical permitting and, where fuel piping is new, additional mechanical or gas approvals. Exact forms, inspections, and fees are set by the local building department. Capital Generator Co. will publish verified parish steps only after we confirm them. Until then, treat this as a reminder to ask the parish — not as a permit guide.";
+  "Standby generator projects typically need electrical permitting and, where fuel piping is new, additional mechanical or gas approvals. Exact forms, inspections, and fees are set by the local building department. Capitol Generators will publish verified parish steps only after we confirm them. Until then, treat this as a reminder to ask the parish — not as a permit guide.";
 
 export const regions = [
   {
@@ -46,7 +46,7 @@ export const locations: LocationPage[] = [
     indexable: true,
     status: "active",
     summary:
-      "Baton Rouge is Capital Generator Co.’s primary market. Capital-city housing ranges from Mid City bungalows and University-area cottages to newer south Baton Rouge and Shenandoah-area homes with large HVAC loads.",
+      "Baton Rouge is Capitol Generators’ primary market. Capital-city housing ranges from Mid City bungalows and University-area cottages to newer south Baton Rouge and Shenandoah-area homes with large HVAC loads.",
     weather:
       "East Baton Rouge summers are long, humid, and air-conditioning dependent. Afternoon storms and the Atlantic hurricane season (June 1–November 30) are the outages people remember; winter ice is less common than heat, but still appears some years. Backup power here is usually a cooling and refrigeration conversation, not a furnace conversation.",
     backupBenefits:
@@ -78,7 +78,7 @@ export const locations: LocationPage[] = [
           "Request a free consultation. Include that the home is in Baton Rouge and we will follow up. Submitting the form does not by itself book an installation.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Baton Rouge, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Baton Rouge, LA | Capitol Generators",
     metaDescription:
       "Whole-home and standby generator installation for Baton Rouge. Learn local sizing, heat-driven loads, and permitting questions — no fake office or reviews.",
   },
@@ -116,7 +116,7 @@ export const locations: LocationPage[] = [
           "Yes. Request a free consultation and include that the home is in Prairieville. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Prairieville, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Prairieville, LA | Capitol Generators",
     metaDescription:
       "Standby generator installation for Prairieville and Ascension Parish. Local notes on new-construction loads, HOAs, and parish permitting.",
   },
@@ -154,7 +154,7 @@ export const locations: LocationPage[] = [
           "Yes. Request a free consultation and include that the home is in Gonzales. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Gonzales, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Gonzales, LA | Capitol Generators",
     metaDescription:
       "Home generator installation in Gonzales, LA. Ascension Parish notes on fuel mix, panels, and tropical-weather backup — no invented prices.",
   },
@@ -192,7 +192,7 @@ export const locations: LocationPage[] = [
           "Yes. Request a free consultation and include that the home is in Denham Springs. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Denham Springs, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Denham Springs, LA | Capitol Generators",
     metaDescription:
       "Standby generator installation in Denham Springs and Livingston Parish, with local notes on flooding, pads, and HVAC-driven sizing.",
   },
@@ -230,7 +230,7 @@ export const locations: LocationPage[] = [
           "Placement has to follow manufacturer clearances, exhaust rules, and a location that can actually be serviced. Trees are a site constraint, not a decoration choice.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Covington, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Covington, LA | Capitol Generators",
     metaDescription:
       "Generator installation for Covington and St. Tammany Parish. Local notes on oaks, mixed housing, and Northshore outage patterns.",
   },
@@ -243,7 +243,7 @@ export const locations: LocationPage[] = [
     indexable: true,
     status: "active",
     summary:
-      "Hammond sits at the I-12 and I-55 crossroads with a university-town mix of historic streets, student-adjacent rentals, and newer parish growth. Capital Generator Co. treats it as a residential market, not a commercial campus business.",
+      "Hammond sits at the I-12 and I-55 crossroads with a university-town mix of historic streets, student-adjacent rentals, and newer parish growth. Capitol Generators treats it as a residential market, not a commercial campus business.",
     weather:
       "Tangipahoa Parish takes Gulf heat, heavy rain, and tropical-season wind. I-12 corridor outages can be regional; neighborhood outages can be a single tree. Either way, summer indoor temperatures climb fast without air conditioning.",
     backupBenefits:
@@ -268,7 +268,7 @@ export const locations: LocationPage[] = [
           "Yes. Request a free consultation and include that the home is in Hammond. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Hammond, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Hammond, LA | Capitol Generators",
     metaDescription:
       "Whole-home generator installation in Hammond and Tangipahoa Parish, with local notes on housing mix, fuel, and summer outages.",
   },
@@ -306,7 +306,7 @@ export const locations: LocationPage[] = [
           "Request a free consultation and include that the home is in Houma. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Houma, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Houma, LA | Capitol Generators",
     metaDescription:
       "Standby generator installation in Houma and Terrebonne Parish. Honest notes on tropical weather, elevation, and what backup power cannot do.",
   },
@@ -344,7 +344,7 @@ export const locations: LocationPage[] = [
           "Utility notification or interconnection rules depend on the provider and the transfer design. We will document verified steps after we confirm them — not before.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Lafayette, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Lafayette, LA | Capitol Generators",
     metaDescription:
       "Whole-home generator installation in Lafayette and Acadiana. Local notes on heat, city versus parish utilities, and honest cost variables.",
   },
@@ -377,12 +377,12 @@ export const locations: LocationPage[] = [
           "Placement has to satisfy clearances, exhaust, flooding risk, and manufacturer instructions. Lakefront preference is not a code argument.",
       },
       {
-        question: "Is Mandeville active for Capital Generator Co.?",
+        question: "Is Mandeville active for Capitol Generators?",
         answer:
           "Yes. Request a free consultation and include that the home is in Mandeville. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Mandeville, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Mandeville, LA | Capitol Generators",
     metaDescription:
       "Standby generator installation in Mandeville, LA. Northshore notes on lakefront lots, oaks, and heat-driven backup power.",
   },
@@ -420,7 +420,7 @@ export const locations: LocationPage[] = [
           "We do not advertise current New Orleans contractor licensing. That claim will appear only after it is verified.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation New Orleans, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation New Orleans, LA | Capitol Generators",
     metaDescription:
       "Home generator installation in New Orleans. Honest notes on historic housing, heat, city permitting, and what backup power cannot solve.",
   },
@@ -433,7 +433,7 @@ export const locations: LocationPage[] = [
     indexable: true,
     status: "active",
     summary:
-      "Slidell sits on the eastern Northshore where I-10, wetlands, and pine-and-oak neighborhoods meet. It is a Capital Generator Co. market with a different storm story than Covington even though they share a parish.",
+      "Slidell sits on the eastern Northshore where I-10, wetlands, and pine-and-oak neighborhoods meet. It is a Capitol Generators market with a different storm story than Covington even though they share a parish.",
     weather:
       "Eastern St. Tammany takes tropical weather, heavy rain, and wind that has historically punished trees and lines — including during Katrina in 2005. Summer heat still makes an outage a cooling emergency within hours.",
     backupBenefits:
@@ -458,7 +458,7 @@ export const locations: LocationPage[] = [
           "No. Keep equipment above water and follow local flood guidance. A generator is not a pump station.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Slidell, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Slidell, LA | Capitol Generators",
     metaDescription:
       "Standby generator installation in Slidell, LA. Eastern Northshore notes on storms, trees, fuel mix, and honest placement limits.",
   },
@@ -496,7 +496,7 @@ export const locations: LocationPage[] = [
           "Request a free consultation and include that the home is in Thibodaux. We will follow up.",
       },
     ],
-    metaTitle: "Whole-Home Generator Installation Thibodaux, LA | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation Thibodaux, LA | Capitol Generators",
     metaDescription:
       "Home generator installation in Thibodaux and Lafourche Parish. Local notes on bayou-country weather, sizing, and permitting questions.",
   },
@@ -516,7 +516,7 @@ const unpublished = (
   published: false,
   indexable: false,
   status: "planned",
-  summary: `${name} is on the planned Capital Generator Co. map. A full local page will be published when unique, verified content is ready.`,
+  summary: `${name} is on the planned Capitol Generators map. A full local page will be published when unique, verified content is ready.`,
   weather: "",
   backupBenefits: "",
   sizingNotes: "",
