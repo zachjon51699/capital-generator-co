@@ -130,7 +130,7 @@ export function LouisianaMap() {
         ))}
       </ul>
       <p className="border-t border-line px-4 py-3 text-xs leading-5 text-muted sm:px-5">
-        Dots mark regions, not offices. Capital Generator Co. does not currently list a public
+        Dots mark regions, not offices. Capitol Generators does not currently list a public
         address.
       </p>
     </div>

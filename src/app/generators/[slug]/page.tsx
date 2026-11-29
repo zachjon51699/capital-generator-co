@@ -113,13 +113,13 @@ export default async function GeneratorSlugPage({
             />
             <figcaption className="sr-only">
               Stock-style photograph of equipment of this type. Not an official manufacturer image
-              and not a Capital Generator Co. installation.
+              and not a Capitol Generators installation.
             </figcaption>
           </figure>
         </div>
         <p className="mt-3 text-xs leading-5 text-muted">
           Stock-style photograph of equipment of this type. Not an official manufacturer image and
-          not a completed Capital Generator Co. installation.
+          not a completed Capitol Generators installation.
         </p>
       </Section>
       <CtaBand leadType={`brand-${brand.slug}`} />

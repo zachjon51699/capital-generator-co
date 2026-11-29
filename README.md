@@ -1,4 +1,4 @@
-# Capital Generator Co.
+# Capitol Generators
 
 Production website for a planned residential standby generator company serving South Louisiana.
 

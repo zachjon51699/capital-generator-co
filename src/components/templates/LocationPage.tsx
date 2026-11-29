@@ -82,7 +82,7 @@ export function LocationPage({ location }: { location: LocationData }) {
         <h2 className="font-display text-3xl text-navy">Permitting notes</h2>
         <p className="mt-4 max-w-3xl text-base leading-7 text-muted">{location.permitting}</p>
         <p className="mt-4 max-w-3xl text-sm leading-6 text-muted">
-          Capital Generator Co. plans to represent Generac, Briggs & Stratton, and Kohler. Until
+          Capitol Generators plans to represent Generac, Briggs & Stratton, and Kohler. Until
           those dealer relationships exist, any brand mention on this site is informational only.
         </p>
       </Section>

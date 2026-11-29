@@ -6,7 +6,7 @@ export const services: ServicePage[] = [
     path: "/generators/whole-home/",
     navGroup: "generators",
     title: "Whole-home generators",
-    metaTitle: "Whole-Home Generator Installation in Louisiana | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Installation in Louisiana | Capitol Generators",
     metaDescription:
       "Whole-home generator installation for South Louisiana houses — how standby systems cover HVAC, fuel choices, and what “whole-home” actually means.",
     h1: "Whole-home generator installation for Louisiana homes",
@@ -57,7 +57,7 @@ export const services: ServicePage[] = [
         ],
       },
       {
-        heading: "How Capital Generator Co. approaches this",
+        heading: "How Capitol Generators approaches this",
         paragraphs: [
           "We focus on residential standby systems for South Louisiana homes. We will not quote a guaranteed kilowatt size or a turnkey price from a web form.",
           "When you request a consultation, tell us the city, fuel situation, and whether cooling the house is non-negotiable. That is enough to start a useful conversation — not enough to pretend the design is finished.",
@@ -87,7 +87,7 @@ export const services: ServicePage[] = [
     path: "/generators/standby/",
     navGroup: "generators",
     title: "Residential standby generators",
-    metaTitle: "Standby Generators in Louisiana | Capital Generator Co.",
+    metaTitle: "Standby Generators in Louisiana | Capitol Generators",
     metaDescription:
       "Understand how residential standby generators start automatically, use a transfer switch, and differ from portable units for South Louisiana homes.",
     h1: "Residential standby generators, explained",
@@ -140,7 +140,7 @@ export const services: ServicePage[] = [
       {
         question: "Can I install a standby generator myself?",
         answer:
-          "Electrical, fuel, and permitting work for a permanently installed generator is not a DIY project. Louisiana work should be performed by appropriately licensed contractors once those services are offered. Capital Generator Co. is not offering installation yet.",
+          "Electrical, fuel, and permitting work for a permanently installed generator is not a DIY project. Louisiana work should be performed by appropriately licensed contractors once those services are offered. Capitol Generators is not offering installation yet.",
       },
     ],
     related: [
@@ -154,7 +154,7 @@ export const services: ServicePage[] = [
     path: "/generators/sizing/",
     navGroup: "generators",
     title: "Generator sizing",
-    metaTitle: "What Size Generator Do I Need? | Capital Generator Co.",
+    metaTitle: "What Size Generator Do I Need? | Capitol Generators",
     metaDescription:
       "Learn how to think about standby generator sizing for a Louisiana home: HVAC, starting loads, fuel, and service capacity — never square footage alone.",
     h1: "Generator sizing for Louisiana homes",
@@ -228,7 +228,7 @@ export const services: ServicePage[] = [
     path: "/generators/installation-cost/",
     navGroup: "generators",
     title: "Generator installation cost",
-    metaTitle: "Whole-Home Generator Cost in Louisiana | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Cost in Louisiana | Capitol Generators",
     metaDescription:
       "See the cost factors behind standby generator installation in South Louisiana. No fabricated prices — equipment, fuel, electrical, site work, and permits all move the budget.",
     h1: "What shapes generator installation cost in Louisiana",
@@ -290,7 +290,7 @@ export const services: ServicePage[] = [
       {
         question: "Does financing exist?",
         answer:
-          "Capital Generator Co. does not currently offer or advertise financing. If a verified program exists later, it will be described here with its actual terms.",
+          "Capitol Generators does not currently offer or advertise financing. If a verified program exists later, it will be described here with its actual terms.",
       },
     ],
     related: [
@@ -304,7 +304,7 @@ export const services: ServicePage[] = [
     path: "/generators/natural-gas/",
     navGroup: "generators",
     title: "Natural gas generators",
-    metaTitle: "Natural Gas Home Generators in Louisiana | Capital Generator Co.",
+    metaTitle: "Natural Gas Home Generators in Louisiana | Capitol Generators",
     metaDescription:
       "How natural gas standby generators work for South Louisiana homes, including runtime, meter limits, and when propane is the better fuel.",
     h1: "Natural gas standby generators",
@@ -364,7 +364,7 @@ export const services: ServicePage[] = [
     path: "/generators/propane/",
     navGroup: "generators",
     title: "Propane generators",
-    metaTitle: "Propane Standby Generators in Louisiana | Capital Generator Co.",
+    metaTitle: "Propane Standby Generators in Louisiana | Capitol Generators",
     metaDescription:
       "Propane standby generators for South Louisiana homes without natural gas, including tank considerations, runtime, and fuel planning.",
     h1: "Propane standby generators",
@@ -424,11 +424,11 @@ export const services: ServicePage[] = [
     path: "/services/residential-installation/",
     navGroup: "services",
     title: "Residential generator installation",
-    metaTitle: "Residential Whole-Home Generator Installation | Capital Generator Co.",
+    metaTitle: "Residential Whole-Home Generator Installation | Capitol Generators",
     metaDescription:
-      "Whole-home generator installation for South Louisiana homes — how Capital Generator Co. approaches load review, fuel, placement, and permitting without unverified contractor claims.",
+      "Whole-home generator installation for South Louisiana homes — how Capitol Generators approaches load review, fuel, placement, and permitting without unverified contractor claims.",
     h1: "Residential whole-home generator installation",
-    lede: "Installation is the difference between owning a generator and actually having backup power. Capital Generator Co. consults with South Louisiana homeowners on whole-home generator installation — from load review to permitting.",
+    lede: "Installation is the difference between owning a generator and actually having backup power. Capitol Generators consults with South Louisiana homeowners on whole-home generator installation — from load review to permitting.",
     image: "/images/louisiana-raised-home.jpg",
     imageAlt: "Raised Louisiana home where generator placement, elevation, and clearances must be planned",
     benefits: [
@@ -490,7 +490,7 @@ export const services: ServicePage[] = [
     path: "/services/automatic-transfer-switches/",
     navGroup: "services",
     title: "Automatic transfer switches",
-    metaTitle: "Automatic Transfer Switches | Capital Generator Co.",
+    metaTitle: "Automatic Transfer Switches | Capitol Generators",
     metaDescription:
       "Learn how automatic transfer switches isolate utility power and connect a home standby generator — a required part of a safe residential backup system.",
     h1: "Automatic transfer switches for home generators",
@@ -550,9 +550,9 @@ export const services: ServicePage[] = [
     path: "/services/generator-replacement/",
     navGroup: "services",
     title: "Generator replacement",
-    metaTitle: "Generator Replacement in Louisiana | Capital Generator Co.",
+    metaTitle: "Generator Replacement in Louisiana | Capitol Generators",
     metaDescription:
-      "When to replace a home standby generator, what reuse is realistic, and how Capital Generator Co. plans to approach replacement after launch.",
+      "When to replace a home standby generator, what reuse is realistic, and how Capitol Generators plans to approach replacement after launch.",
     h1: "Home generator replacement",
     lede: "Replacement is not always a like-for-like swap. Pads, gas lines, transfer switches, and the house load may have changed since the original unit was set.",
     image: "/images/standby-generator-closeup.jpg",
@@ -610,7 +610,7 @@ export const services: ServicePage[] = [
     path: "/resources/hurricane-preparedness/",
     navGroup: "resources",
     title: "Hurricane preparedness and backup power",
-    metaTitle: "Hurricane Backup Power for Louisiana Homes | Capital Generator Co.",
+    metaTitle: "Hurricane Backup Power for Louisiana Homes | Capitol Generators",
     metaDescription:
       "How standby generators fit a South Louisiana hurricane plan — and what they cannot replace. Preparedness guidance with no fake storm guarantees.",
     h1: "Hurricane preparedness and backup power",

@@ -1,3 +1,4 @@
+import { site } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 export function Logo({
@@ -35,7 +36,7 @@ export function Logo({
       </svg>
       <span className="flex min-w-0 flex-col leading-none">
         <span className={cn("font-sans text-[0.9rem] font-bold tracking-tight whitespace-nowrap sm:text-[0.95rem]", text)}>
-          Capital Generator Co.
+          {site.name}
         </span>
         <span className={cn("mt-1 hidden font-sans text-[0.68rem] tracking-[0.14em] uppercase sm:block", sub)}>
           Power When It Matters Most

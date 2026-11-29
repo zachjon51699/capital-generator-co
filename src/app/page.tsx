@@ -15,9 +15,9 @@ import { faqJsonLd, webPageJsonLd } from "@/lib/seo";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Whole-Home Generator Installation in Louisiana | Capital Generator Co.",
+  title: "Whole-Home Generator Installation in Louisiana | Capitol Generators",
   description:
-    "Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with Capital Generator Co.",
+    "Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with Capitol Generators.",
   path: "/",
 });
 
@@ -153,7 +153,7 @@ export default function HomePage() {
         </div>
         <p className="mt-4 text-xs leading-5 text-muted">
           Photographs are stock-style images of equipment of this type, not official manufacturer
-          photography and not completed Capital Generator Co. installations.
+          photography and not completed Capitol Generators installations.
         </p>
       </Section>
 
@@ -186,7 +186,7 @@ export default function HomePage() {
       </Section>
 
       <Section tone="paper">
-        <Eyebrow>Why Capital Generator Co.</Eyebrow>
+        <Eyebrow>Why Capitol Generators</Eyebrow>
         <h2 className="mt-3 max-w-3xl font-display text-3xl text-navy sm:text-4xl">
           A South Louisiana practice, built in the open
         </h2>

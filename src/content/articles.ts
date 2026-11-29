@@ -4,7 +4,7 @@ export const articles: Article[] = [
   {
     slug: "whole-home-generator-cost-louisiana",
     title: "How Much Does a Whole-Home Generator Cost in Louisiana?",
-    metaTitle: "Whole-Home Generator Cost in Louisiana | Capital Generator Co.",
+    metaTitle: "Whole-Home Generator Cost in Louisiana | Capitol Generators",
     metaDescription:
       "Cost factors for whole-home standby generators in Louisiana: equipment, fuel, electrical, site work, and permits. No fabricated statewide prices.",
     category: "cost",
@@ -19,7 +19,7 @@ export const articles: Article[] = [
         heading: "Why a statewide number would be a guess",
         paragraphs: [
           "National roundups often mix portable units, equipment-only list prices, and turnkey suburban installs from other climates. A Prairieville lot with underground utilities, a raised Houma home, and a tight Uptown New Orleans side yard are not the same job.",
-          "Capital Generator Co. will not publish a fabricated “typical Louisiana install is $X–$Y” range. When we have completed, documented jobs, we can talk about those jobs. Until then, the useful thing is knowing which variables will move your number.",
+          "Capitol Generators will not publish a fabricated “typical Louisiana install is $X–$Y” range. When we have completed, documented jobs, we can talk about those jobs. Until then, the useful thing is knowing which variables will move your number.",
         ],
       },
       {
@@ -67,7 +67,7 @@ export const articles: Article[] = [
   {
     slug: "what-size-generator-do-i-need",
     title: "What Size Generator Do I Need for My Home?",
-    metaTitle: "What Size Generator Do I Need? | Capital Generator Co.",
+    metaTitle: "What Size Generator Do I Need? | Capitol Generators",
     metaDescription:
       "How to think about standby generator size: HVAC, starting watts, fuel, and service capacity. Why square footage is not a sizing method.",
     category: "sizing",
@@ -112,7 +112,7 @@ export const articles: Article[] = [
   {
     slug: "standby-vs-portable-generators",
     title: "Standby Generators vs. Portable Generators",
-    metaTitle: "Standby vs Portable Generators | Capital Generator Co.",
+    metaTitle: "Standby vs Portable Generators | Capitol Generators",
     metaDescription:
       "A clear comparison of standby and portable generators for Louisiana homes: automation, fuel, safety, and what each product is actually for.",
     category: "ownership",
@@ -159,7 +159,7 @@ export const articles: Article[] = [
   {
     slug: "prepare-louisiana-home-hurricane-season",
     title: "How to Prepare Your Louisiana Home for Hurricane Season",
-    metaTitle: "Hurricane Season Home Prep in Louisiana | Capital Generator Co.",
+    metaTitle: "Hurricane Season Home Prep in Louisiana | Capitol Generators",
     metaDescription:
       "How standby generators fit a Louisiana hurricane plan — and what they cannot replace. Season timing from the National Weather Service, not folklore.",
     category: "preparedness",
@@ -213,7 +213,7 @@ export const articles: Article[] = [
   {
     slug: "natural-gas-vs-propane-standby-generators",
     title: "Natural Gas vs. Propane Standby Generators",
-    metaTitle: "Natural Gas vs Propane Standby Generators | Capital Generator Co.",
+    metaTitle: "Natural Gas vs Propane Standby Generators | Capitol Generators",
     metaDescription:
       "How to choose natural gas or propane for a home standby generator in South Louisiana. Property first, brand preference second.",
     category: "fuel",
@@ -254,7 +254,7 @@ export const articles: Article[] = [
   {
     slug: "can-a-whole-home-generator-power-my-air-conditioner",
     title: "Can a Whole-Home Generator Power My Air Conditioner?",
-    metaTitle: "Can a Generator Power My Air Conditioner? | Capital Generator Co.",
+    metaTitle: "Can a Generator Power My Air Conditioner? | Capitol Generators",
     metaDescription:
       "Yes — if the generator and transfer design are sized for the compressor. Why HVAC is the load that makes or breaks Louisiana backup power.",
     category: "sizing",
@@ -295,7 +295,7 @@ export const articles: Article[] = [
   {
     slug: "how-long-does-standby-generator-installation-take",
     title: "How Long Does Standby Generator Installation Take?",
-    metaTitle: "Standby Generator Installation Timeline | Capital Generator Co.",
+    metaTitle: "Standby Generator Installation Timeline | Capitol Generators",
     metaDescription:
       "What actually drives standby generator installation time: equipment, permits, fuel, and site work. No fake “installed this weekend” promises.",
     category: "ownership",
@@ -323,7 +323,7 @@ export const articles: Article[] = [
       {
         heading: "What we will publish later",
         paragraphs: [
-          "When Capital Generator Co. is operating, we can describe our actual queue and typical duration from jobs we have completed. Until then, treat duration as a variable and be wary of guaranteed 48-hour installs advertised by anyone.",
+          "When Capitol Generators is operating, we can describe our actual queue and typical duration from jobs we have completed. Until then, treat duration as a variable and be wary of guaranteed 48-hour installs advertised by anyone.",
         ],
       },
     ],
@@ -336,7 +336,7 @@ export const articles: Article[] = [
   {
     slug: "is-a-whole-home-generator-worth-it",
     title: "Is a Whole-Home Generator Worth the Investment?",
-    metaTitle: "Is a Whole-Home Generator Worth It? | Capital Generator Co.",
+    metaTitle: "Is a Whole-Home Generator Worth It? | Capitol Generators",
     metaDescription:
       "How to judge whether a whole-home standby generator is worth it: outage pattern, medical and cooling needs, and honest ownership cost — no fake ROI.",
     category: "cost",
@@ -377,7 +377,7 @@ export const articles: Article[] = [
   {
     slug: "how-automatic-transfer-switches-work",
     title: "How Automatic Transfer Switches Work",
-    metaTitle: "How Automatic Transfer Switches Work | Capital Generator Co.",
+    metaTitle: "How Automatic Transfer Switches Work | Capitol Generators",
     metaDescription:
       "A plain-language explanation of automatic transfer switches: isolating the utility, connecting the generator, and returning the home to the grid.",
     category: "ownership",
@@ -424,7 +424,7 @@ export const articles: Article[] = [
   {
     slug: "what-to-consider-before-buying-home-standby-generator",
     title: "What to Consider Before Buying a Home Standby Generator",
-    metaTitle: "What to Consider Before Buying a Standby Generator | Capital Generator Co.",
+    metaTitle: "What to Consider Before Buying a Standby Generator | Capitol Generators",
     metaDescription:
       "A practical checklist before buying a home standby generator: loads, fuel, placement, permits, and who will actually install and maintain it.",
     category: "ownership",
@@ -439,7 +439,7 @@ export const articles: Article[] = [
         heading: "Start with loads and fuel, not a brand",
         paragraphs: [
           "Write the must-run list. Note natural gas, propane, or neither. Photograph the panel directory and the likely outdoor location. Those four things eliminate more bad purchases than any brochure.",
-          "Brand pages on this site are educational. Capital Generator Co. plans to represent Generac, Briggs & Stratton, and Kohler, and is not an authorized dealer for those manufacturers today. Do not let a logo substitute for a load list.",
+          "Brand pages on this site are educational. Capitol Generators plans to represent Generac, Briggs & Stratton, and Kohler, and is not an authorized dealer for those manufacturers today. Do not let a logo substitute for a load list.",
         ],
       },
       {
@@ -465,7 +465,7 @@ export const articles: Article[] = [
   {
     slug: "what-happens-when-utility-power-returns",
     title: "What Happens to Your Generator When Utility Power Returns?",
-    metaTitle: "When Utility Power Returns | Capital Generator Co.",
+    metaTitle: "When Utility Power Returns | Capitol Generators",
     metaDescription:
       "How a standby generator and transfer switch return a house to the grid, cool down, and stop — and what you should not do while that happens.",
     category: "ownership",
@@ -506,7 +506,7 @@ export const articles: Article[] = [
   {
     slug: "understanding-generator-maintenance",
     title: "Understanding Generator Maintenance Requirements",
-    metaTitle: "Home Generator Maintenance | Capital Generator Co.",
+    metaTitle: "Home Generator Maintenance | Capitol Generators",
     metaDescription:
       "What home standby generator maintenance actually involves: exercise cycles, oil, filters, batteries, and load tests. No fake service-plan offer.",
     category: "ownership",
@@ -533,7 +533,7 @@ export const articles: Article[] = [
       {
         heading: "What we are not selling today",
         paragraphs: [
-          "Capital Generator Co. does not currently offer maintenance contracts, 24/7 service, or warranties. When those exist as verified offerings, they will be described as such. Skipping maintenance because no one has called you is still a bad idea; hire a currently operating provider if the unit you already own needs care now.",
+          "Capitol Generators does not currently offer maintenance contracts, 24/7 service, or warranties. When those exist as verified offerings, they will be described as such. Skipping maintenance because no one has called you is still a bad idea; hire a currently operating provider if the unit you already own needs care now.",
         ],
       },
     ],

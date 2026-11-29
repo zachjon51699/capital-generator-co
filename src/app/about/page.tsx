@@ -10,9 +10,9 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "About Capital Generator Co.",
+  title: "About Capitol Generators",
   description:
-    "Capital Generator Co. offers whole-home generator installation consultations for South Louisiana homeowners, with Greater Baton Rouge as the primary market.",
+    "Capitol Generators offers whole-home generator installation consultations for South Louisiana homeowners, with Greater Baton Rouge as the primary market.",
   path: "/about/",
 });
 
@@ -27,7 +27,7 @@ export default function AboutPage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "About Capital Generator Co.",
+            name: "About Capitol Generators",
             description: metadata.description || "",
             path: "/about/",
           }),
@@ -41,7 +41,7 @@ export default function AboutPage() {
           Built for Louisiana homes — without borrowed credentials
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Capital Generator Co. consults on whole-home generator installation for South Louisiana
+          Capitol Generators consults on whole-home generator installation for South Louisiana
           homeowners, with Greater Baton Rouge as the primary market. Request a free consultation to
           talk through your home.
         </p>
