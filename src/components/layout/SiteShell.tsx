@@ -21,7 +21,7 @@ export function SiteShell({
       {minimal ? (
         <LandingHeader />
       ) : (
-        <Suspense fallback={<div className="h-[4.25rem] bg-navy" aria-hidden="true" />}>
+        <Suspense fallback={<div className="h-16 bg-navy sm:h-20" aria-hidden="true" />}>
           <Header />
         </Suspense>
       )}

@@ -11,7 +11,7 @@ export function Footer() {
     <footer className="bg-navy-800 text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
         <div className="lg:col-span-1">
-          <Logo inverted />
+          <Logo size="footer" />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/70">
             Whole-home generator installation for South Louisiana homes. {site.slogan}.
           </p>
