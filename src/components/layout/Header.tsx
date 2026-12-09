@@ -21,7 +21,7 @@ export function Header() {
     <header className="sticky top-0 z-40 border-b border-white/10 bg-navy">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
         <Link href="/" className="min-w-0" onClick={() => setOpen(false)}>
-          <Logo inverted />
+          <Logo />
         </Link>
 
         <nav className="hidden items-center gap-1 lg:flex" aria-label="Primary">

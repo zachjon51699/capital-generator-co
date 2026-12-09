@@ -6,7 +6,7 @@ export function LandingHeader() {
     <header className="bg-navy">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3 sm:px-6">
         <Link href="/">
-          <Logo inverted />
+          <Logo />
         </Link>
         <Link href="/privacy/" className="font-sans text-sm text-white/80 hover:text-white">
           Privacy
