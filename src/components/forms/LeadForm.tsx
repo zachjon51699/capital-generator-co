@@ -125,8 +125,7 @@ export function LeadForm({
     >
       <h2 className="font-display text-2xl text-navy sm:text-3xl">{copy.formTitle}</h2>
       <p className="mt-2 text-sm leading-6 text-muted">
-        Share a few details about your home so we can follow up about a residential standby
-        generator consultation.
+        Share a few details about your home so we can follow up with a free generator quote.
       </p>
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -213,12 +212,15 @@ export function LeadForm({
             ))}
           </select>
         </label>
-        {!compact ? (
-          <label className="block text-sm font-semibold text-navy sm:col-span-2">
-            Additional comments <span className="font-normal text-muted">(optional)</span>
-            <textarea className={cn(fieldClass, "mt-1 min-h-24")} name="comments" rows={4} />
-          </label>
-        ) : null}
+        <label className="block text-sm font-semibold text-navy sm:col-span-2">
+          Notes about your home <span className="font-normal text-muted">(optional)</span>
+          <textarea
+            className={cn(fieldClass, compact ? "mt-1 min-h-16" : "mt-1 min-h-24")}
+            name="comments"
+            rows={compact ? 2 : 4}
+            placeholder="City, natural gas or propane, air-conditioning notes…"
+          />
+        </label>
       </div>
 
       <div className="absolute left-[-9999px] h-0 w-0 overflow-hidden" aria-hidden="true">

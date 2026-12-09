@@ -38,12 +38,12 @@ export default function AboutPage() {
         <Breadcrumbs items={crumbs} />
         <Eyebrow className="mt-8">{site.slogan}</Eyebrow>
         <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-          Built for Louisiana homes — without borrowed credentials
+          Whole-home generator installation for Greater Baton Rouge
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Capitol Generators consults on whole-home generator installation for South Louisiana
-          homeowners, with Greater Baton Rouge as the primary market. Request a free consultation to
-          talk through your home.
+          Capitol Generators helps homeowners plan automatic standby power — sized for Louisiana
+          heat, quoted for the house you have, with Greater Baton Rouge as the primary market.
+          Request a free generator quote to talk through your home.
         </p>
       </Section>
       <CtaBand leadType="about" />
@@ -58,11 +58,12 @@ export default function AboutPage() {
             </p>
           </div>
           <div>
-            <h2 className="font-display text-3xl text-navy">What we will not invent</h2>
+            <h2 className="font-display text-3xl text-navy">How we work with homeowners</h2>
             <p className="mt-4 text-base leading-7 text-muted">
-              We do not advertise a license number, insurance certificate, manufacturer
-              authorization, finished job gallery, financing program, warranty, public phone
-              number, or street address. Those appear only after they are real.
+              Start with a quote request: city, fuel, and what must stay on during an outage. We
+              follow up about sizing, placement, and the permit path for that address. Verified
+              license, dealer, and project details appear on this site when they exist — not as
+              placeholders.
             </p>
           </div>
         </div>

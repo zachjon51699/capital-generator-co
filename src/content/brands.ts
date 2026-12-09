@@ -12,10 +12,10 @@ export const brands: BrandPage[] = [
     published: site.manufacturers.generac.published,
     authorizedDealer: false,
     title: "Generac home standby generators",
-    metaTitle: "Generac Generators",
+    metaTitle: "Generac Generators Baton Rouge | Capitol Generators",
     metaDescription:
       "Generac home standby generators for South Louisiana homes. Capitol Generators plans to represent Generac at launch and is not an authorized dealer today.",
-    h1: "Generac home standby generators",
+    h1: "Generac whole-home generator installation (educational)",
     lede: "Generac is the brand many homeowners use as a stand-in for automatic standby power. Capitol Generators plans to represent Generac home standby generators. This page is educational. We are not an authorized Generac dealer today, and we do not sell, warrant, or install Generac products until that relationship is confirmed.",
     image: "/images/generac-home-standby.jpg",
     imageAlt:
@@ -43,10 +43,10 @@ export const brands: BrandPage[] = [
     published: site.manufacturers.briggsStratton.published,
     authorizedDealer: false,
     title: "Briggs & Stratton standby generators",
-    metaTitle: "Briggs & Stratton Generators",
+    metaTitle: "Briggs & Stratton Generators | Capitol Generators",
     metaDescription:
       "Briggs & Stratton home standby generators for South Louisiana. Capitol Generators plans to represent Briggs & Stratton at launch and is not an authorized dealer today.",
-    h1: "Briggs & Stratton home standby generators",
+    h1: "Briggs & Stratton whole-home generator installation (educational)",
     lede: "Briggs & Stratton manufactures standby generators used on residential properties. Capitol Generators plans to represent Briggs & Stratton. This page is educational. We are not an authorized Briggs & Stratton dealer today.",
     image: "/images/briggs-stratton-home-standby.jpg",
     imageAlt:
@@ -73,10 +73,10 @@ export const brands: BrandPage[] = [
     published: site.manufacturers.kohler.published,
     authorizedDealer: false,
     title: "Kohler home standby generators",
-    metaTitle: "Kohler Generators",
+    metaTitle: "Kohler Generators | Capitol Generators",
     metaDescription:
       "Kohler residential standby generators for South Louisiana. Capitol Generators plans to represent Kohler at launch and is not an authorized dealer today.",
-    h1: "Kohler home standby generators",
+    h1: "Kohler whole-home generator installation (educational)",
     lede: "Kohler (including the broader Kohler/Rehlko power organization) manufactures residential standby generators. Capitol Generators plans to represent Kohler. This page is educational. We are not an authorized Kohler dealer today.",
     image: "/images/kohler-home-standby.jpg",
     imageAlt:

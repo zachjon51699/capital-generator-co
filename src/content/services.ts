@@ -6,9 +6,9 @@ export const services: ServicePage[] = [
     path: "/generators/whole-home/",
     navGroup: "generators",
     title: "Whole-home generators",
-    metaTitle: "Whole-Home Generator Installation in Louisiana | Capitol Generators",
+    metaTitle: "Whole-Home Generators in Louisiana | Capitol Generators",
     metaDescription:
-      "Whole-home generator installation for South Louisiana houses — how standby systems cover HVAC, fuel choices, and what “whole-home” actually means.",
+      "Whole-home generator installation for Greater Baton Rouge and South Louisiana houses — how standby systems cover HVAC, fuel choices, and what “whole-home” actually means.",
     h1: "Whole-home generator installation for Louisiana homes",
     lede: "Whole-home generator installation is a permanently installed standby system designed to carry the circuits you actually live on — lights, refrigeration, communications, and, when sized correctly, air conditioning — after utility power fails.",
     image: "/images/hero-standby-louisiana-home.jpg",
@@ -87,10 +87,10 @@ export const services: ServicePage[] = [
     path: "/generators/standby/",
     navGroup: "generators",
     title: "Residential standby generators",
-    metaTitle: "Standby Generators in Louisiana | Capitol Generators",
+    metaTitle: "Standby Generator Installation in Louisiana | Capitol Generators",
     metaDescription:
       "Understand how residential standby generators start automatically, use a transfer switch, and differ from portable units for South Louisiana homes.",
-    h1: "Residential standby generators, explained",
+    h1: "Whole-home standby generator installation, explained",
     lede: "Standby generators sit outside the home, watch the utility through a transfer switch, and are designed to restore selected circuits automatically when the grid fails.",
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Close-up of a beige standby generator enclosure on a concrete pad beside a home",
@@ -157,7 +157,7 @@ export const services: ServicePage[] = [
     metaTitle: "What Size Generator Do I Need? | Capitol Generators",
     metaDescription:
       "Learn how to think about standby generator sizing for a Louisiana home: HVAC, starting loads, fuel, and service capacity — never square footage alone.",
-    h1: "Generator sizing for Louisiana homes",
+    h1: "Whole-home generator installation sizing for Louisiana homes",
     lede: "The right standby generator size is a load problem. Square footage, neighbor anecdotes, and online “kW per bedroom” charts are not a design method.",
     image: "/images/home-kitchen-evening.jpg",
     imageAlt: "Lit kitchen at dusk, representing the household loads a standby generator may need to carry",
@@ -231,7 +231,7 @@ export const services: ServicePage[] = [
     metaTitle: "Whole-Home Generator Cost in Louisiana | Capitol Generators",
     metaDescription:
       "See the cost factors behind standby generator installation in South Louisiana. No fabricated prices — equipment, fuel, electrical, site work, and permits all move the budget.",
-    h1: "What shapes generator installation cost in Louisiana",
+    h1: "What shapes whole-home generator installation cost in Louisiana",
     lede: "A whole-home standby generator is a packaged project: equipment, fuel, electrical, site work, and permitting. Anyone offering a single statewide price before seeing the house is guessing.",
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Residential standby generator on a concrete pad, representing installed backup equipment",
@@ -245,8 +245,8 @@ export const services: ServicePage[] = [
         body: "Heat, soil, flood elevation, long gas runs, and parish permitting all show up in real bids even when the generator on the brochure looks the same.",
       },
       {
-        title: "No invented numbers on this site",
-        body: "We will not publish a fake “typical Louisiana install is $X.” When we have completed, documented jobs, we can talk about ranges from those jobs.",
+        title: "Quoted for the house you have",
+        body: "Dollar ranges belong on a site review, not a statewide slogan. When documented installs exist, verified ranges can appear in the table below.",
       },
     ],
     sections: [
@@ -307,7 +307,7 @@ export const services: ServicePage[] = [
     metaTitle: "Natural Gas Home Generators in Louisiana | Capitol Generators",
     metaDescription:
       "How natural gas standby generators work for South Louisiana homes, including runtime, meter limits, and when propane is the better fuel.",
-    h1: "Natural gas standby generators",
+    h1: "Natural gas whole-home generator installation",
     lede: "Where a home already has a natural gas meter, many standby generators can take fuel from that utility instead of storing gasoline or propane on site.",
     image: "/images/hero-standby-louisiana-home.jpg",
     imageAlt: "Standby generator beside a Louisiana home, a typical location for a utility-fed gas backup unit",
@@ -367,7 +367,7 @@ export const services: ServicePage[] = [
     metaTitle: "Propane Standby Generators in Louisiana | Capitol Generators",
     metaDescription:
       "Propane standby generators for South Louisiana homes without natural gas, including tank considerations, runtime, and fuel planning.",
-    h1: "Propane standby generators",
+    h1: "Propane whole-home generator installation",
     lede: "Liquid propane (LP) lets a standby generator run from an on-site tank — a common path for rural lots, some Northshore properties, and homes that were never tied to a gas main.",
     image: "/images/propane-tank-home.jpg",
     imageAlt: "Propane storage tank on a residential lot, used to fuel some standby generators",
@@ -461,9 +461,9 @@ export const services: ServicePage[] = [
         ],
       },
       {
-        heading: "Pre-launch status",
+        heading: "How a consultation turns into a plan",
         paragraphs: [
-          "Registering interest does not schedule a crew. It tells us where demand is and what kinds of homes we should be ready to serve. If you need installation this season, hire a company that is already legally able to do the work.",
+          "A quote request is the start of a site-specific conversation: city, fuel, HVAC, and a photo of the likely pad location. It does not schedule a crew by itself, and it does not require a deposit.",
         ],
       },
     ],
@@ -480,9 +480,77 @@ export const services: ServicePage[] = [
       },
     ],
     related: [
-      { label: "Anticipated process", href: "/about/" },
+      { label: "Turnkey installation", href: "/services/turnkey-installation/" },
       { label: "Automatic transfer switches", href: "/services/automatic-transfer-switches/" },
       { label: "Service areas", href: "/service-areas/" },
+    ],
+  },
+  {
+    slug: "turnkey-installation",
+    path: "/services/turnkey-installation/",
+    navGroup: "services",
+    title: "Turnkey generator installation",
+    metaTitle: "Turnkey Whole-Home Generator Installation | Capitol Generators",
+    metaDescription:
+      "Turnkey whole-home generator installation for Greater Baton Rouge homes: equipment, transfer switch, fuel, pad, permitting path, and startup in one plan.",
+    h1: "Turnkey whole-home generator installation",
+    lede: "Turnkey means one plan for the pieces that make backup power real: the generator, automatic transfer switch, fuel piping, pad, permit path, and startup — so you are not coordinating three trades from a spreadsheet.",
+    image: "/images/louisiana-raised-home.jpg",
+    imageAlt: "Raised Louisiana home where a turnkey generator installation has to plan pad, fuel, and clearances together",
+    benefits: [
+      {
+        title: "One conversation instead of three bids",
+        body: "Equipment, electrical, and fuel have to agree. A turnkey plan is how those pieces are sized together for a Baton Rouge-area house.",
+      },
+      {
+        title: "Site conditions named early",
+        body: "Live oaks, raised homes, HOA screening, and gas-meter distance belong in the first walk, not as change orders later.",
+      },
+      {
+        title: "Startup is part of the job",
+        body: "A generator on a pad is not finished until transfer, fuel, and owner orientation are done.",
+      },
+    ],
+    sections: [
+      {
+        heading: "What turnkey includes on this site",
+        paragraphs: [
+          "A complete residential standby project typically includes load and site review, equipment selection, pad, generator set, fuel piping, transfer equipment, commissioning, and owner orientation. Inspection by the authority having jurisdiction is part of doing the work in the open.",
+          "Turnkey is not a promise that every parish desk, utility, and HOA moves on the same calendar. It is a promise that those pieces are treated as one project instead of leftover homework for the homeowner.",
+        ],
+        bullets: [
+          "Load review that treats air conditioning honestly",
+          "Pad location, clearances, and exhaust",
+          "Natural gas or propane designed for the generator, not the kitchen range",
+          "Listed automatic transfer equipment",
+          "Permit path confirmed with the city or parish that actually governs the lot",
+          "Startup, exercise settings, and what the unit will and will not power",
+        ],
+      },
+      {
+        heading: "Why Greater Baton Rouge houses need a single plan",
+        paragraphs: [
+          "A Prairieville HOA lot, a Mid City cottage, and a west-bank Addis subdivision do not share a default kilowatt number or a default gas run. Copying a national “turnkey in a weekend” pitch onto those lots is how people buy the wrong machine.",
+          "Capitol Generators consults on whole-home generator installation with Greater Baton Rouge as the primary market. Request a quote with the city, fuel, and a photo of the likely pad location. That is enough to start a useful plan.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Is turnkey the same as a guaranteed price on the website?",
+        answer:
+          "No. Turnkey describes the scope: equipment, transfer, fuel, pad, and startup together. The number still comes from the house.",
+      },
+      {
+        question: "Do I still need to be involved?",
+        answer:
+          "Yes. HOA rules, fuel decisions, and which loads must stay on are household choices. Turnkey means you are not left to hire the electrician and the gas fitter as separate projects.",
+      },
+    ],
+    related: [
+      { label: "Residential installation", href: "/services/residential-installation/" },
+      { label: "Installation cost", href: "/generators/installation-cost/" },
+      { label: "Generator sizing", href: "/generators/sizing/" },
     ],
   },
   {
@@ -493,7 +561,7 @@ export const services: ServicePage[] = [
     metaTitle: "Automatic Transfer Switches | Capitol Generators",
     metaDescription:
       "Learn how automatic transfer switches isolate utility power and connect a home standby generator — a required part of a safe residential backup system.",
-    h1: "Automatic transfer switches for home generators",
+    h1: "Automatic transfer switches for whole-home generator installation",
     lede: "The transfer switch is the traffic officer between the utility and the generator. Without listed transfer equipment, a standby generator cannot legally or safely feed a house.",
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Outdoor standby generator that depends on indoor or service-entrance transfer equipment",
@@ -553,7 +621,7 @@ export const services: ServicePage[] = [
     metaTitle: "Generator Replacement in Louisiana | Capitol Generators",
     metaDescription:
       "When to replace a home standby generator, what reuse is realistic, and how Capitol Generators plans to approach replacement after launch.",
-    h1: "Home generator replacement",
+    h1: "Whole-home generator installation and replacement",
     lede: "Replacement is not always a like-for-like swap. Pads, gas lines, transfer switches, and the house load may have changed since the original unit was set.",
     image: "/images/standby-generator-closeup.jpg",
     imageAlt: "Existing standby generator enclosure that may be a candidate for replacement rather than repair",
@@ -613,7 +681,7 @@ export const services: ServicePage[] = [
     metaTitle: "Hurricane Backup Power for Louisiana Homes | Capitol Generators",
     metaDescription:
       "How standby generators fit a South Louisiana hurricane plan — and what they cannot replace. Preparedness guidance with no fake storm guarantees.",
-    h1: "Hurricane preparedness and backup power",
+    h1: "Hurricane preparedness and whole-home generator installation",
     lede: "Standby generators are one piece of a hurricane plan, not the plan. They can keep a habitable house running after the wind passes. They cannot stop flooding, downed oaks, or a late evacuation.",
     image: "/images/louisiana-storm-sky.jpg",
     imageAlt: "Dark storm clouds over a South Louisiana neighborhood of brick homes and live oaks",

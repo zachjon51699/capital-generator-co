@@ -3,7 +3,7 @@ import type { Route } from "next";
 import { Logo } from "@/components/brand/Logo";
 import { footerNav } from "@/config/navigation";
 import { hasEmail, hasPhone, site } from "@/config/site";
-import { publishedLocations } from "@/content/locations";
+import { featuredFooterLocations } from "@/content/locations";
 import { TrackedEmail, TrackedTel } from "@/components/analytics/TrackedLink";
 
 export function Footer() {
@@ -13,7 +13,8 @@ export function Footer() {
         <div className="lg:col-span-1">
           <Logo size="footer" />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/70">
-            Whole-home generator installation for South Louisiana homes. {site.slogan}.
+            Whole-home generator installation for Greater Baton Rouge and South Louisiana homes.{" "}
+            {site.slogan}.
           </p>
         </div>
 
@@ -37,7 +38,7 @@ export function Footer() {
             Service areas
           </h2>
           <ul className="mt-4 space-y-2 text-sm text-white/75">
-            {publishedLocations().map((location) => (
+            {featuredFooterLocations().map((location) => (
               <li key={location.slug}>
                 <Link
                   className="hover:text-white"
@@ -47,6 +48,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link className="hover:text-white" href={"/service-areas/" as Route}>
+                All service areas
+              </Link>
+            </li>
           </ul>
         </div>
 

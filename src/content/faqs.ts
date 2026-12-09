@@ -2,24 +2,19 @@ import type { FaqItem } from "@/types/content";
 
 export const homepageFaqs: FaqItem[] = [
   {
-    question: "Do you install whole-home generators in Louisiana?",
+    question: "Do you install whole-home generators in Baton Rouge?",
     answer:
-      "Yes. Capitol Generators consults with South Louisiana homeowners on whole-home generator installation — standby equipment, transfer switches, fuel, and sizing. Request a free consultation. License, insurance, and manufacturer-authorization claims appear on this site only after they are independently verified.",
+      "Yes. Capitol Generators consults with Greater Baton Rouge homeowners on whole-home generator installation — standby equipment, automatic transfer switches, fuel, and sizing. Request a free generator quote to get started.",
   },
   {
-    question: "How do I get started?",
+    question: "How do I get a free generator quote?",
     answer:
-      "Request a free consultation. Tell us about your home, fuel, and what you want to keep running during an outage. We follow up using the contact details you provide. Submitting the form does not book an installation or require a deposit.",
-  },
-  {
-    question: "Do you currently claim to be licensed, insured, or a factory-authorized dealer?",
-    answer:
-      "Those claims appear on this site only after they are independently verified. We plan to represent Generac, Briggs & Stratton, and Kohler. Educational pages about those products do not mean Capitol Generators is an authorized dealer today.",
+      "Use the form on this page. Tell us the city, ZIP, fuel if you know it, and what you want to keep running during an outage. We follow up using the contact details you provide. Submitting the form does not book an installation or require a deposit.",
   },
   {
     question: "What parts of Louisiana do you serve?",
     answer:
-      "The primary market is Greater Baton Rouge, with coverage across the Northshore, Greater New Orleans, Lafayette and Acadiana, and Houma–Thibodaux. Individual city pages distinguish published local pages from communities that are still being written.",
+      "The primary market is Greater Baton Rouge, including Prairieville, Gonzales, Denham Springs, Zachary, Central, and nearby west-bank and Ascension communities. Secondary coverage includes the Northshore, Greater New Orleans, Lafayette, Houma, and Thibodaux.",
   },
   {
     question: "Can you size a generator from my home’s square footage?",
@@ -27,14 +22,19 @@ export const homepageFaqs: FaqItem[] = [
       "No. Square footage is a weak proxy. A useful estimate starts with the loads you want to keep — especially air conditioning — plus fuel type, electrical service size, and whether you need essential-circuit or whole-home coverage.",
   },
   {
-    question: "How much does a whole-home generator cost in Louisiana?",
+    question: "How much does whole-house generator installation cost?",
     answer:
-      "There is no honest single price. Equipment size, fuel, transfer-switch type, gas piping or propane, pad and placement, panel work, and local permitting all move the number. See our installation cost page for the variables, then request a consultation for a conversation about your house.",
+      "There is no honest single price. Equipment size, transfer-switch type, gas piping or propane, pad and placement, panel work, and local permitting all move the number. See our installation cost page for the buckets, then request a quote for your house.",
   },
   {
     question: "Will a standby generator run my air conditioner?",
     answer:
-      "Often yes, if the generator and transfer design are sized for the compressor’s starting and running load. Many undersized “whole-home” conversations fail on HVAC. That is a load-calculation question, not a marketing claim.",
+      "Often yes, if the generator and transfer design are sized for the compressor’s starting and running load. Many undersized “whole-home” conversations fail on HVAC. That is a load-calculation question, not a slogan.",
+  },
+  {
+    question: "Do you sell Generac generators in Baton Rouge?",
+    answer:
+      "Capitol Generators plans to represent Generac, Briggs & Stratton, and Kohler. Educational pages about those products do not mean we are an authorized dealer today. Dealer claims appear only after they are verified.",
   },
 ];
 
@@ -47,17 +47,17 @@ export const landingFaqs: FaqItem[] = [
   {
     question: "Are you asking for a deposit?",
     answer:
-      "No. A consultation request does not require payment, a contract, or a scheduled site visit.",
+      "No. A generator quote request does not require payment, a contract, or a scheduled site visit.",
   },
   {
     question: "I need a generator before the next hurricane. Can you help?",
     answer:
-      "Request a consultation now. Standby installation is not a 72-hour project — equipment, fuel, electrical work, and permits take calendar time — so starting the conversation early is the useful move.",
+      "Request a quote now. Standby installation is not a 72-hour project — equipment, fuel, electrical work, and permits take calendar time — so starting the conversation early is the useful move.",
   },
   {
     question: "Do you serve my city?",
     answer:
-      "If your ZIP is in Greater Baton Rouge, the Northshore, Greater New Orleans, Lafayette, Houma, Thibodaux, or nearby communities listed on our service areas page, you are in the coverage map. Request a consultation and include your city so we can follow up.",
+      "If your ZIP is in Greater Baton Rouge or nearby communities listed on our service areas page, you are in the primary coverage map. Secondary markets include the Northshore, New Orleans, Lafayette, Houma, and Thibodaux. Include your city on the form so we can follow up.",
   },
 ];
 
@@ -82,10 +82,5 @@ export const generalFaqs: FaqItem[] = [
     question: "Do standby generators need maintenance?",
     answer:
       "Yes. Oil, filters, battery, exercise cycles, and periodic load testing are normal ownership tasks. Skipping them is a common reason a unit fails the first time the grid goes down.",
-  },
-  {
-    question: "Will this website show customer reviews soon?",
-    answer:
-      "Only after real completed jobs exist and customers have actually written them. We will not publish placeholder ratings, invented testimonials, or copied reviews.",
   },
 ];

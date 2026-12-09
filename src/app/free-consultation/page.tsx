@@ -7,9 +7,9 @@ import { prelaunchDisclosure } from "@/config/site";
 import { buildMetadata, faqJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Free Consultation",
+  title: "Free Generator Quote | Capitol Generators",
   description:
-    "Request a free consultation for whole-home generator installation in South Louisiana. Tell us about your home and we will follow up.",
+    "Get a free generator quote for whole-home generator installation in Baton Rouge and Greater Baton Rouge. Tell us about your home and we will follow up.",
   path: "/free-consultation/",
 });
 
@@ -29,12 +29,12 @@ export default function FreeConsultationPage() {
       <main className="bg-paper">
         <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
           <h1 className="font-display text-4xl text-navy sm:text-5xl">
-            Request a free consultation.
+            Get a free quote for whole-home generator installation
           </h1>
           <p className="mt-4 max-w-3xl text-lg leading-8 text-muted">
-            Whole-home generator installation for homeowners across Greater Baton Rouge and South
-            Louisiana. Use the form below — we will follow up. Submitting this form does not book
-            an installation or require a deposit.
+            Tell us about your Baton Rouge-area home — fuel, square footage if you know it, and
+            what you want running during an outage. We will follow up. Submitting this form does
+            not book an installation or require a deposit.
           </p>
         </div>
         <CtaBand leadType="free-consultation" />

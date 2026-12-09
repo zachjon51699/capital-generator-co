@@ -66,10 +66,10 @@ export function organizationJsonLd() {
     name: site.name,
     url: site.domain,
     slogan: site.slogan,
-    areaServed: {
-      "@type": "AdministrativeArea",
-      name: "South Louisiana",
-    },
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "Greater Baton Rouge" },
+      { "@type": "AdministrativeArea", name: "South Louisiana" },
+    ],
     knowsAbout: [
       "Residential standby generators",
       "Whole-home generator installation",
@@ -115,7 +115,11 @@ export function serviceJsonLd(input: {
     description: input.description,
     url: absoluteUrl(input.path),
     provider: { "@type": "Organization", name: site.name, url: site.domain },
-    areaServed: { "@type": "AdministrativeArea", name: "South Louisiana" },
+    areaServed: [
+      { "@type": "City", name: "Baton Rouge" },
+      { "@type": "AdministrativeArea", name: "Greater Baton Rouge" },
+      { "@type": "AdministrativeArea", name: "South Louisiana" },
+    ],
     serviceType: "Whole-home generator installation",
   };
 }

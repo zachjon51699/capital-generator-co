@@ -54,12 +54,16 @@ export const site = {
     financingEnabled: false,
     warrantiesEnabled: false,
   },
+  pricing: {
+    publishedRanges: false,
+    ranges: [] as { item: string; range: string; notes: string }[],
+  },
   announcement: {
     enabled: true,
     prelaunch:
-      "Request a free consultation for whole-home generator installation across South Louisiana.",
+      "Get a free generator quote for whole-home generator installation in Greater Baton Rouge.",
     operational:
-      "Request a free consultation for whole-home generator installation across South Louisiana.",
+      "Get a free generator quote for whole-home generator installation in Greater Baton Rouge.",
   },
   analytics: {
     gtmId: process.env.NEXT_PUBLIC_GTM_ID ?? "",
@@ -104,17 +108,17 @@ export function canShowClickToCall() {
 
 export function ctas() {
   return {
-    primary: { label: "Request a Free Consultation", href: "/free-consultation/" },
-    secondary: { label: "How Generator Sizing Works", href: "/generators/sizing/" },
+    primary: { label: "Get a Free Generator Quote", href: "/free-consultation/" },
+    secondary: { label: "Find the Right Generator for Your Home", href: "/generators/sizing/" },
     nav: { label: "Request a Free Consultation", href: "/free-consultation/" },
-    mobile: { label: "Request a Free Consultation", href: "/free-consultation/" },
-    formTitle: "Request a free consultation",
-    formSubmit: "Request a Free Consultation",
+    mobile: { label: "Get a Free Generator Quote", href: "#register" },
+    formTitle: "Get a free generator quote",
+    formSubmit: "Get My Generator Estimate",
     success:
       "Thank you. We received your request and will follow up using the contact details you provided.",
-    interestLabel: "Request a Free Consultation",
+    interestLabel: "Get a Free Generator Quote",
   };
 }
 
 export const prelaunchDisclosure =
-  "Submitting this form requests a follow-up about residential standby generator installation. It does not create a contract or require a deposit. License, insurance, and authorized-dealer claims appear on this site only after they are independently verified.";
+  "Submitting this form requests a follow-up about residential standby generator installation. It does not create a contract or require a deposit.";

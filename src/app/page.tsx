@@ -7,17 +7,20 @@ import { CtaBand } from "@/components/ui/CtaBand";
 import { FaqList } from "@/components/ui/FaqList";
 import { Eyebrow, Section } from "@/components/ui/Section";
 import { ctas, site } from "@/config/site";
+import { TrackedConsultation } from "@/components/analytics/TrackedLink";
+import { buttonClass } from "@/components/ui/Button";
+import { TrustSignals } from "@/components/ui/TrustSignals";
 import { brands, plannedManufacturerLineup } from "@/content/brands";
 import { homepageFaqs } from "@/content/faqs";
-import { publishedLocations } from "@/content/locations";
+import { featuredFooterLocations } from "@/content/locations";
 import { benefits, installationSteps } from "@/content/process";
-import { faqJsonLd, webPageJsonLd } from "@/lib/seo";
+import { faqJsonLd, serviceJsonLd, webPageJsonLd } from "@/lib/seo";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Whole-Home Generator Installation in Louisiana | Capitol Generators",
+  title: "Generator Installation Baton Rouge, LA | Capitol Generators",
   description:
-    "Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with Capitol Generators.",
+    "Whole-home generator installation in Baton Rouge, Prairieville, Gonzales and surrounding areas. Contact Capitol Generators for a free generator quote.",
   path: "/",
 });
 
@@ -29,7 +32,12 @@ export default function HomePage() {
       <JsonLd
         data={[
           webPageJsonLd({
-            name: "Whole-Home Generator Installation in Louisiana",
+            name: "Whole-Home Generator Installation in Baton Rouge, LA",
+            description: metadata.description || "",
+            path: "/",
+          }),
+          serviceJsonLd({
+            name: "Whole-home generator installation in Baton Rouge",
             description: metadata.description || "",
             path: "/",
           }),
@@ -49,22 +57,29 @@ export default function HomePage() {
         <div className="relative mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-4 py-16 sm:min-h-[40rem] sm:px-6 sm:py-24">
           <Eyebrow>{site.slogan}</Eyebrow>
           <h1 className="mt-4 max-w-3xl font-display text-4xl text-white sm:text-6xl">
-            Whole-Home Generator Installation for Louisiana Homes.
+            Whole-Home Generator Installation in Baton Rouge, LA
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-8 text-white/85">
-            Whole-home generator installation for unexpected outages — standby systems designed to
-            keep your family comfortable, connected, and protected through South Louisiana heat and
-            storms.
+            Automatic standby generators keep Baton Rouge homes cool, the fridge running, and the
+            lights on when the grid drops — without extension cords in a storm. Capitol Generators
+            helps Greater Baton Rouge homeowners size and plan whole-home generator installation,
+            then follows up with a free quote.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <ButtonLink href="#register">{cta.primary.label}</ButtonLink>
+            <TrackedConsultation
+              href="#register"
+              location="home-hero"
+              className={buttonClass("primary")}
+            >
+              {cta.primary.label}
+            </TrackedConsultation>
             <ButtonLink href={cta.secondary.href} variant="ghost">
               {cta.secondary.label}
             </ButtonLink>
           </div>
           <p className="mt-6 max-w-xl text-sm text-white/70">
-            Serving homeowners across Greater Baton Rouge and South Louisiana. Request a free
-            consultation to talk through your home, fuel, and backup-power options.
+            Primary market: Greater Baton Rouge — including Prairieville, Gonzales, Denham Springs,
+            Zachary, and nearby communities. Secondary coverage across South Louisiana.
           </p>
         </div>
       </section>
@@ -100,13 +115,14 @@ export default function HomePage() {
             </h2>
             <p className="mt-4 text-base leading-7 text-muted">
               A portable generator is a tool you operate. Whole-home generator installation is a
-              standby system built into the house: outdoor equipment, piped fuel, and an automatic
-              transfer switch that isolates the utility before the generator feeds selected circuits.
+              standby system built into the house: outdoor equipment, piped natural gas or propane,
+              and an automatic transfer switch that restores selected circuits — including air
+              conditioning when the design supports it.
             </p>
             <ul className="mt-5 space-y-2 text-sm leading-6 text-muted">
               <li>Automatic startup after the transfer switch sees a utility outage.</li>
-              <li>Natural gas or propane — chosen from the property, not a brand preference.</li>
-              <li>Whole-home coverage only when the load, fuel, and service capacity support it.</li>
+              <li>Home backup sized for Louisiana heat, refrigeration, and the loads you will not shut off.</li>
+              <li>Turnkey planning for pad, fuel, electrical, and startup — quoted for your address.</li>
             </ul>
             <div className="mt-6 flex flex-wrap gap-3">
               <ButtonLink href="/generators/standby/" variant="secondary">
@@ -188,30 +204,33 @@ export default function HomePage() {
       <Section tone="paper">
         <Eyebrow>Why Capitol Generators</Eyebrow>
         <h2 className="mt-3 max-w-3xl font-display text-3xl text-navy sm:text-4xl">
-          A South Louisiana practice, built in the open
+          Backup power planned for Greater Baton Rouge homes
         </h2>
         <div className="mt-8 grid gap-6 md:grid-cols-3">
           <article className="bg-white p-6">
-            <h3 className="font-sans text-lg font-bold text-navy">Honest about status</h3>
+            <h3 className="font-sans text-lg font-bold text-navy">Stay cool through the outage</h3>
             <p className="mt-3 text-sm leading-6 text-muted">
-              We do not invent licenses, dealer badges, reviews, phone numbers, or job photos. When
-              those exist, they will be verified here.
+              Residential generator installation here is an air-conditioning conversation first.
+              We treat compressor starting load as the hinge, not a footnote.
             </p>
           </article>
           <article className="bg-white p-6">
-            <h3 className="font-sans text-lg font-bold text-navy">Education before a pitch</h3>
+            <h3 className="font-sans text-lg font-bold text-navy">Custom, not catalog</h3>
             <p className="mt-3 text-sm leading-6 text-muted">
-              Sizing, cost factors, fuel, and hurricane-season planning are documented so you can
-              shop this category with a sharper list — including if you hire someone else this year.
+              Fuel, panel, lot access, and which circuits must stay on decide the machine. Two
+              houses with the same floor plan can need different standby generators.
             </p>
           </article>
           <article className="bg-white p-6">
-            <h3 className="font-sans text-lg font-bold text-navy">Regional on purpose</h3>
+            <h3 className="font-sans text-lg font-bold text-navy">Clear next step</h3>
             <p className="mt-3 text-sm leading-6 text-muted">
-              Greater Baton Rouge is the primary market, with secondary coverage
-              across the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.
+              Request a free generator quote. Tell us the city, fuel, and what you want running.
+              We follow up — no deposit to start the conversation.
             </p>
           </article>
+        </div>
+        <div className="mt-8">
+          <TrustSignals />
         </div>
       </Section>
 
@@ -236,15 +255,16 @@ export default function HomePage() {
           <div>
             <Eyebrow>Service areas</Eyebrow>
             <h2 className="mt-3 font-display text-3xl text-navy sm:text-4xl">
-              Service areas across South Louisiana
+              Generator installers near you in Greater Baton Rouge
             </h2>
             <p className="mt-4 text-base leading-7 text-muted">
-              Greater Baton Rouge is the primary market, with coverage across the Northshore, New
-              Orleans, Lafayette, Houma, and Thibodaux. Cities with full local pages are listed
-              first. Additional communities publish as unique content is ready.
+              Greater Baton Rouge is the primary market for whole-home generator installation —
+              Baton Rouge, Prairieville, Gonzales, Denham Springs, Zachary, Central, and nearby
+              west-bank and Ascension communities. Secondary markets include the Northshore, New
+              Orleans, Lafayette, Houma, and Thibodaux.
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
-              {publishedLocations().map((location) => (
+              {featuredFooterLocations().map((location) => (
                 <ButtonLink
                   key={location.slug}
                   href={`/service-areas/${location.slug}/`}
@@ -264,7 +284,7 @@ export default function HomePage() {
       </Section>
 
       <Section>
-        <h2 className="font-display text-3xl text-navy sm:text-4xl">Questions before you register</h2>
+        <h2 className="font-display text-3xl text-navy sm:text-4xl">Questions before you request a quote</h2>
         <div className="mt-8 max-w-3xl">
           <FaqList items={homepageFaqs} />
         </div>
