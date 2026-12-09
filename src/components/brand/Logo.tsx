@@ -2,8 +2,8 @@ import Image from "next/image";
 import { cn } from "@/lib/utils";
 
 const sizeClass = {
-  header: "h-10 w-10 sm:h-14 sm:w-14",
-  footer: "h-12 w-12 sm:h-14 sm:w-14",
+  header: "h-10 w-auto sm:h-12",
+  footer: "h-12 w-auto sm:h-14",
 } as const;
 
 export function Logo({
@@ -15,14 +15,14 @@ export function Logo({
 }) {
   return (
     <Image
-      src="/images/capitol-generators-logo.png"
+      src="/images/capitol-generators-wordmark.png"
       alt="Capitol Generators"
-      width={1024}
-      height={1024}
-      className={cn("rounded-full object-contain", sizeClass[size], className)}
-      sizes={size === "footer" ? "56px" : "(min-width: 640px) 56px, 40px"}
-      quality={85}
-      loading={size === "header" ? "eager" : "lazy"}
+      width={959}
+      height={355}
+      className={cn("w-auto object-contain", sizeClass[size], className)}
+      sizes={size === "footer" ? "200px" : "(min-width: 640px) 192px, 160px"}
+      quality={90}
+      priority={size === "header"}
     />
   );
 }
