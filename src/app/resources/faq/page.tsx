@@ -38,11 +38,11 @@ export default function FaqPage() {
         <Breadcrumbs items={crumbs} />
         <Eyebrow className="mt-8">Resources</Eyebrow>
         <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-          Frequently asked questions
+          Whole-home generator installation FAQs
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
-          Direct answers. If a claim would require a license, a completed job, or a phone number we
-          do not have, it is not on this list.
+          Direct answers about standby generators, sizing, cost, and Greater Baton Rouge service
+          areas — so you can request a quote with a clearer picture of the house.
         </p>
       </Section>
       <CtaBand leadType="faq" />

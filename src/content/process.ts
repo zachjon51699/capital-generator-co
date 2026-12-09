@@ -17,7 +17,7 @@ export const installationSteps = [
   {
     step: 4,
     title: "Permit-ready installation",
-    body: "Installation follows a documented permit and inspection path. License and insurance claims appear on this site only after those credentials are confirmed.",
+    body: "Installation follows the city or parish path that actually governs the lot — electrical work, fuel piping, and inspection — instead of a generic statewide checklist.",
   },
   {
     step: 5,

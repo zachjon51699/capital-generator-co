@@ -9,9 +9,9 @@ import { locationsByRegion } from "@/content/locations";
 import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Whole-Home Generator Installation Service Areas | Capitol Generators",
+  title: "Generator Installation Service Areas | Greater Baton Rouge",
   description:
-    "Whole-home generator installation across Greater Baton Rouge, the Northshore, New Orleans, Lafayette, Houma, and Thibodaux.",
+    "Whole-home generator installation in Greater Baton Rouge — Baton Rouge, Prairieville, Gonzales, Denham Springs, and nearby communities — plus South Louisiana secondary markets.",
   path: "/service-areas/",
 });
 
@@ -35,9 +35,9 @@ export default function ServiceAreasPage() {
       />
       <Section>
         <Breadcrumbs items={crumbs} />
-        <Eyebrow className="mt-8">South Louisiana</Eyebrow>
+        <Eyebrow className="mt-8">Greater Baton Rouge first</Eyebrow>
         <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-          Whole-home generator installation across South Louisiana
+          Whole-home generator installation across Greater Baton Rouge
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">
           Greater Baton Rouge is the primary market for whole-home generator installation. Secondary

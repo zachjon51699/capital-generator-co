@@ -21,18 +21,21 @@ const newsreader = Newsreader({
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: `Whole-Home Generator Installation in Louisiana | ${site.name}`,
+    default: `Generator Installation Baton Rouge, LA | ${site.name}`,
     template: `%s | ${site.name}`,
   },
   description:
-    `Whole-home generator installation for South Louisiana homes. Learn standby generator sizing, installation costs, and backup power options with ${site.name}.`,
+    "Whole-home generator installation in Baton Rouge, Prairieville, Gonzales and surrounding areas. Contact Capitol Generators for a free generator quote.",
   applicationName: site.name,
-    keywords: [
+  keywords: [
     "whole home generator installation",
     "whole-home generator installation Louisiana",
     "generator installation Louisiana",
     "standby generator installation",
+    "generator installation Baton Rouge",
     "whole-home generators Baton Rouge",
+    "standby generator installation Baton Rouge",
+    "Generac generators Baton Rouge",
     "standby generators Louisiana",
     "residential generator installation",
     "hurricane backup power",

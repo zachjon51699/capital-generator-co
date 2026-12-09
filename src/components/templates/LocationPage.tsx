@@ -5,6 +5,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { ButtonLink } from "@/components/ui/Button";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { ctas } from "@/config/site";
+import { TrackedConsultation } from "@/components/analytics/TrackedLink";
+import { buttonClass } from "@/components/ui/Button";
 import { getLocation } from "@/content/locations";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd, webPageJsonLd } from "@/lib/seo";
 import type { LocationPage as LocationData } from "@/types/content";
@@ -44,13 +46,16 @@ export function LocationPage({ location }: { location: LocationData }) {
           Whole-home generator installation in {location.name}, Louisiana
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-8 text-muted">{location.summary}</p>
-        <div className="mt-6 inline-block border border-line bg-paper px-4 py-2 text-sm text-navy">
-          Status: {location.status === "planned" ? "Planned — not currently installing" : "Active"}
-        </div>
         <div className="mt-8 flex flex-wrap gap-3">
-          <ButtonLink href={cta.primary.href}>{cta.primary.label}</ButtonLink>
+          <TrackedConsultation
+            href="#register"
+            location={`city-hero-${location.slug}`}
+            className={buttonClass("primary")}
+          >
+            {cta.primary.label}
+          </TrackedConsultation>
           <ButtonLink href="/generators/sizing/" variant="secondary">
-            Generator sizing
+            {cta.secondary.label}
           </ButtonLink>
         </div>
       </Section>
@@ -82,8 +87,9 @@ export function LocationPage({ location }: { location: LocationData }) {
         <h2 className="font-display text-3xl text-navy">Permitting notes</h2>
         <p className="mt-4 max-w-3xl text-base leading-7 text-muted">{location.permitting}</p>
         <p className="mt-4 max-w-3xl text-sm leading-6 text-muted">
-          Capitol Generators plans to represent Generac, Briggs & Stratton, and Kohler. Until
-          those dealer relationships exist, any brand mention on this site is informational only.
+          Capitol Generators consults on Generac, Briggs & Stratton, and Kohler home standby
+          equipment as part of a planned lineup. Brand pages stay educational until a dealer
+          relationship is confirmed.
         </p>
       </Section>
 

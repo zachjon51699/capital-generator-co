@@ -1,4 +1,5 @@
 import type { LocationPage } from "@/types/content";
+import { greaterBatonRougeCities } from "@/content/greater-baton-rouge";
 
 const plannedPermitting =
   "Standby generator projects typically need electrical permitting and, where fuel piping is new, additional mechanical or gas approvals. Exact forms, inspections, and fees are set by the local building department. Capitol Generators will publish verified parish steps only after we confirm them. Until then, treat this as a reminder to ask the parish — not as a permit guide.";
@@ -65,22 +66,23 @@ export const locations: LocationPage[] = [
       "zachary-la",
       "central-la",
       "port-allen-la",
+      "dutchtown-la",
     ],
     faqs: [
       {
         question: "Do you have a Baton Rouge shop location?",
         answer:
-          "No public office or showroom is listed yet. We will not invent an address. Service-area language on this page describes the Baton Rouge market, not a storefront.",
+          "Capitol Generators does not currently list a public office or showroom. This page describes the Baton Rouge market for whole-home generator installation, not a storefront.",
       },
       {
-        question: "Is generator installation currently available in Baton Rouge?",
+        question: "How do I get a generator quote in Baton Rouge?",
         answer:
-          "Request a free consultation. Include that the home is in Baton Rouge and we will follow up. Submitting the form does not by itself book an installation.",
+          "Request a free generator quote and include that the home is in Baton Rouge. Submitting the form does not book an installation or require a deposit.",
       },
     ],
     metaTitle: "Whole-Home Generator Installation Baton Rouge, LA | Capitol Generators",
     metaDescription:
-      "Whole-home and standby generator installation for Baton Rouge. Learn local sizing, heat-driven loads, and permitting questions — no fake office or reviews.",
+      "Whole-home generator installation in Baton Rouge, LA. Standby sizing for heat-driven loads, fuel, and East Baton Rouge permitting — request a free quote.",
   },
   {
     slug: "prairieville-la",
@@ -179,7 +181,7 @@ export const locations: LocationPage[] = [
     permitting:
       "Confirm generator and electrical permitting with Livingston Parish (and the City of Denham Springs if the address is inside city limits). Floodplain rules, if they apply to the lot, are a separate conversation from the electrical permit. " +
       plannedPermitting,
-    nearby: ["walker-la", "baton-rouge-la", "central-la", "ponchatoula-la"],
+    nearby: ["walker-la", "watson-la", "baton-rouge-la", "central-la"],
     faqs: [
       {
         question: "Will a generator help if the house floods?",
@@ -500,6 +502,7 @@ export const locations: LocationPage[] = [
     metaDescription:
       "Home generator installation in Thibodaux and Lafourche Parish. Local notes on bayou-country weather, sizing, and permitting questions.",
   },
+  ...greaterBatonRougeCities,
 ];
 
 const unpublished = (
@@ -529,40 +532,6 @@ const unpublished = (
 });
 
 locations.push(
-  unpublished("central-la", "Central", "East Baton Rouge Parish", "Greater Baton Rouge", [
-    "baton-rouge-la",
-    "zachary-la",
-    "denham-springs-la",
-  ]),
-  unpublished("walker-la", "Walker", "Livingston Parish", "Greater Baton Rouge", [
-    "denham-springs-la",
-    "baton-rouge-la",
-  ]),
-  unpublished("zachary-la", "Zachary", "East Baton Rouge Parish", "Greater Baton Rouge", [
-    "baton-rouge-la",
-    "central-la",
-  ]),
-  unpublished("port-allen-la", "Port Allen", "West Baton Rouge Parish", "Greater Baton Rouge", [
-    "baton-rouge-la",
-    "brusly-la",
-  ]),
-  unpublished("brusly-la", "Brusly", "West Baton Rouge Parish", "Greater Baton Rouge", [
-    "port-allen-la",
-    "addis-la",
-    "baton-rouge-la",
-  ]),
-  unpublished("addis-la", "Addis", "West Baton Rouge Parish", "Greater Baton Rouge", [
-    "brusly-la",
-    "plaquemine-la",
-  ]),
-  unpublished("st-gabriel-la", "St. Gabriel", "Iberville Parish", "Greater Baton Rouge", [
-    "gonzales-la",
-    "geismar-la",
-  ]),
-  unpublished("geismar-la", "Geismar", "Ascension Parish", "Greater Baton Rouge", [
-    "gonzales-la",
-    "prairieville-la",
-  ]),
   unpublished("madisonville-la", "Madisonville", "St. Tammany Parish", "Northshore and Tangipahoa", [
     "covington-la",
     "mandeville-la",
@@ -639,7 +608,37 @@ locations.push(
 );
 
 export function publishedLocations() {
-  return locations.filter((location) => location.published);
+  const regionRank = new Map<string, number>(
+    regions.map((region, index) => [region.name, index]),
+  );
+  return locations
+    .filter((location) => location.published)
+    .sort((a, b) => {
+      const rankA = regionRank.get(a.region) ?? 99;
+      const rankB = regionRank.get(b.region) ?? 99;
+      if (rankA !== rankB) return rankA - rankB;
+      if (a.slug === "baton-rouge-la") return -1;
+      if (b.slug === "baton-rouge-la") return 1;
+      return a.name.localeCompare(b.name);
+    });
+}
+
+export function featuredFooterLocations() {
+  const slugs = [
+    "baton-rouge-la",
+    "prairieville-la",
+    "gonzales-la",
+    "denham-springs-la",
+    "zachary-la",
+    "central-la",
+    "covington-la",
+    "new-orleans-la",
+    "lafayette-la",
+    "houma-la",
+  ];
+  return slugs
+    .map((slug) => getLocation(slug))
+    .filter((location): location is LocationPage => Boolean(location?.published));
 }
 
 export function getLocation(slug: string) {

@@ -10,7 +10,7 @@ import { buildMetadata, breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 export const metadata = buildMetadata({
   title: "Contact Capitol Generators",
   description:
-    "Contact Capitol Generators about whole-home generator installation in South Louisiana. Request a free consultation and we will follow up.",
+    "Contact Capitol Generators about whole-home generator installation in Baton Rouge and Greater Baton Rouge. Request a free generator quote and we will follow up.",
   path: "/contact/",
 });
 
@@ -37,12 +37,12 @@ export default function ContactPage() {
         <div className="mt-8 max-w-2xl">
             <Eyebrow>Contact</Eyebrow>
             <h1 className="mt-3 font-display text-4xl text-navy sm:text-5xl">
-              Request a free consultation.
+              Contact us about whole-home generator installation
             </h1>
             <p className="mt-5 text-lg leading-8 text-muted">
               {hasPhone() || hasEmail()
                 ? "Use the form below or the published contact details to reach the team."
-                : "Use the form below and we will follow up using the contact details you provide. A public phone number is not listed yet — the form is the fastest way to reach us."}
+                : "Use the form below for a free generator quote. We will follow up using the contact details you provide."}
             </p>
             <dl className="mt-8 space-y-4 text-sm">
               <div>

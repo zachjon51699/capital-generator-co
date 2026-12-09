@@ -73,6 +73,11 @@ export const primaryNav: NavItem[] = [
         description: "The path from consultation to a permitted install.",
       },
       {
+        label: "Turnkey Generator Installation",
+        href: "/services/turnkey-installation/",
+        description: "One plan for equipment, transfer, fuel, pad, and startup.",
+      },
+      {
         label: "Automatic Transfer Switches",
         href: "/services/automatic-transfer-switches/",
         description: "How the home disconnects from the utility and connects to backup.",
@@ -112,6 +117,7 @@ export const footerNav = {
     { label: "Generator sizing", href: "/generators/sizing/" },
     { label: "Installation cost", href: "/generators/installation-cost/" },
     { label: "Residential installation", href: "/services/residential-installation/" },
+    { label: "Turnkey installation", href: "/services/turnkey-installation/" },
     { label: "Automatic transfer switches", href: "/services/automatic-transfer-switches/" },
     { label: "Generac", href: "/generators/generac/" },
     { label: "Briggs & Stratton", href: "/generators/briggs-stratton/" },
