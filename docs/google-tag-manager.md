@@ -23,4 +23,4 @@ Configure GA4, Google Ads, and Meta Pixel **inside GTM**, using `NEXT_PUBLIC_GA4
 
 ## Google Search Console
 
-After launch on https://www.capitalgeneratorco.com, verify the property, submit `https://www.capitalgeneratorco.com/sitemap.xml`, and inspect a homepage URL. Keep brand dealer pages out of the sitemap until they are meant to rank.
+After launch on https://capitolgenerators.com, verify the property, submit `https://capitolgenerators.com/sitemap.xml`, and inspect a homepage URL. Keep brand dealer pages out of the sitemap until they are meant to rank.
