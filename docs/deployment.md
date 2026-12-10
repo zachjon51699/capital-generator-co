@@ -7,8 +7,8 @@ The app is Vercel-ready (`npm run build`).
 1. Import the GitHub repository.
 2. Framework preset: Next.js.
 3. Add environment variables from `docs/environment-variables.md`.
-4. Production domain: `www.capitalgeneratorco.com` with HTTPS.
-5. Redirect apex `capitalgeneratorco.com` → `www.capitalgeneratorco.com`.
+4. Production domain: `capitolgenerators.com` with HTTPS.
+5. Do not 301 `capitol-generators.netlify.app` until DNS for `capitolgenerators.com` is live.
 
 ## Pre-launch advertising
 

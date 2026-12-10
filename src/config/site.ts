@@ -4,7 +4,7 @@ export const site = {
   name: "Capitol Generators",
   legalName: "Capitol Generators",
   slogan: "Power When It Matters Most",
-  domain: "https://www.capitalgeneratorco.com",
+  domain: "https://capitolgenerators.com",
   anticipatedLaunch: "",
   operatingMode: "operational" as OperatingMode,
   publicAdvertisingEnabled: false,

@@ -1,10 +1,12 @@
+import { site } from "@/config/site";
+
 export function cn(...parts: Array<string | false | null | undefined>) {
   return parts.filter(Boolean).join(" ");
 }
 
 export function absoluteUrl(path = "/") {
   const normalized = path.startsWith("/") ? path : `/${path}`;
-  return new URL(normalized, "https://www.capitalgeneratorco.com").toString();
+  return new URL(normalized, site.domain).toString();
 }
 
 export function formatPhoneDisplay(phone: string) {

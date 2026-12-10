@@ -3,7 +3,7 @@
 Production website for a planned residential standby generator company serving South Louisiana.
 
 - **Stack:** Next.js App Router, TypeScript, Tailwind CSS
-- **Domain:** https://www.capitalgeneratorco.com
+- **Domain:** https://capitolgenerators.com
 - **Default mode:** operational (consultation requests; phone, license, and dealer claims stay off until verified)
 
 ## Scripts
