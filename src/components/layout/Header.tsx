@@ -6,9 +6,9 @@ import type { Route } from "next";
 import { usePathname } from "next/navigation";
 import { Logo } from "@/components/brand/Logo";
 import { buttonClass } from "@/components/ui/Button";
-import { TrackedConsultation } from "@/components/analytics/TrackedLink";
+import { TrackedConsultation, TrackedTel } from "@/components/analytics/TrackedLink";
 import { primaryNav } from "@/config/navigation";
-import { ctas } from "@/config/site";
+import { canShowClickToCall, ctas, site } from "@/config/site";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -102,6 +102,14 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
+          {canShowClickToCall() ? (
+            <TrackedTel
+              href={site.contact.phoneHref}
+              className="whitespace-nowrap font-sans text-xs font-semibold text-white hover:text-orange sm:text-sm"
+            >
+              {site.contact.phone}
+            </TrackedTel>
+          ) : null}
           <div className="hidden md:block">
             <TrackedConsultation
               href={cta.nav.href}
@@ -158,6 +166,14 @@ export function Header() {
               ))}
             </ul>
           </nav>
+          {canShowClickToCall() ? (
+            <TrackedTel
+              href={site.contact.phoneHref}
+              className="mt-4 block font-sans text-base font-semibold text-white hover:text-orange"
+            >
+              Call {site.contact.phone}
+            </TrackedTel>
+          ) : null}
           <TrackedConsultation
             href={cta.nav.href}
             location="mobile-menu"

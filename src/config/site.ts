@@ -24,8 +24,8 @@ export const site = {
     paper: "#F4F6F8",
   },
   contact: {
-    phone: "",
-    phoneHref: "",
+    phone: "225-475-9305",
+    phoneHref: "tel:+12254759305",
     email: "",
     addressLine1: "",
     addressLine2: "",

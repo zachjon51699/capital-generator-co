@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { site } from "@/config/site";
+import { hasPhone, site } from "@/config/site";
 import { absoluteUrl } from "@/lib/utils";
 
 type BuildMetadataInput = {
@@ -66,6 +66,9 @@ export function organizationJsonLd() {
     name: site.name,
     url: site.domain,
     slogan: site.slogan,
+    ...(hasPhone()
+      ? { telephone: site.contact.phoneHref.replace(/^tel:/, "") }
+      : {}),
     areaServed: [
       { "@type": "AdministrativeArea", name: "Greater Baton Rouge" },
       { "@type": "AdministrativeArea", name: "South Louisiana" },
