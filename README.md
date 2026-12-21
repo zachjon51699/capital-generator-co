@@ -4,7 +4,7 @@ Production website for a planned residential standby generator company serving S
 
 - **Stack:** Next.js App Router, TypeScript, Tailwind CSS
 - **Domain:** https://capitolgenerators.com
-- **Default mode:** operational (consultation requests; phone, license, and dealer claims stay off until verified)
+- **Default mode:** operational (consultation requests; public phone published; license and dealer claims stay off until verified)
 
 ## Scripts
 
