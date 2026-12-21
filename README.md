@@ -23,7 +23,7 @@ Edit `src/config/site.ts` to fill verified phone, email, address, licensing, man
 ## Integrations
 
 - [Environment variables](docs/environment-variables.md)
-- [GoHighLevel webhook](docs/gohighlevel.md)
+- [GoHighLevel Private Integration](docs/gohighlevel.md)
 - [Google Tag Manager](docs/google-tag-manager.md)
 - [Deployment](docs/deployment.md)
 
