@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { site } from "@/config/site";
+import { hasGhlPrivateIntegration, upsertLeadToGhl } from "@/lib/ghl";
 import { rateLimit } from "@/lib/rate-limit";
 import { clampText, isValidEmail, isValidUsPhone, isValidZip } from "@/lib/utils";
 
@@ -137,6 +138,18 @@ export async function POST(request: Request) {
       referrer: clampText(body.referrer ?? "", 300),
     },
   };
+
+  if (hasGhlPrivateIntegration()) {
+    try {
+      await upsertLeadToGhl(payload);
+    } catch {
+      return NextResponse.json(
+        { ok: false, error: "We could not record your request. Please try again." },
+        { status: 502 },
+      );
+    }
+    return NextResponse.json({ ok: true, stored: "crm" });
+  }
 
   if (site.crm.webhookUrl) {
     try {

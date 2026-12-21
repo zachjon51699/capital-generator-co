@@ -1,49 +1,48 @@
 # GoHighLevel integration
 
-Lead forms `POST` JSON to `/api/lead/`. After validation, rate limiting, and spam checks, the server posts to `GHL_WEBHOOK_URL` when that variable is set.
+Lead forms `POST` JSON to `/api/lead/`. After validation, rate limiting, and spam checks, the server creates or updates the HighLevel contact with a **Private Integration** token.
 
-## Payload
+Private Integration is the production path. Do not depend on an empty `GHL_WEBHOOK_URL`. If both a Private Integration token and a webhook URL are set, only the Private Integration runs (they are not complementary; posting both would duplicate contacts).
 
-```json
-{
-  "source": "capital-generator-co-website",
-  "mode": "operational",
-  "leadType": "interest",
-  "page": "/free-consultation/",
-  "firstName": "",
-  "lastName": "",
-  "phone": "",
-  "email": "",
-  "postalCode": "",
-  "squareFootage": "",
-  "fuel": "natural-gas",
-  "timeline": "Just researching",
-  "comments": "",
-  "tags": ["website", "operational", "south-louisiana"],
-  "attribution": {
-    "utm_source": "",
-    "utm_medium": "",
-    "utm_campaign": "",
-    "utm_content": "",
-    "utm_term": "",
-    "gclid": "",
-    "gbraid": "",
-    "wbraid": "",
-    "landing_page": "",
-    "referrer": ""
-  }
-}
-```
+## Environment variables
 
-Map those fields onto a GHL inbound webhook / form. Suggested GHL fields: first name, last name, phone, email, postal code, and custom fields for fuel, timeline, square footage, comments, landing page, and UTMs.
+Set these on the host (Netlify production and local `.env.local`). Never commit values. Never prefix them with `NEXT_PUBLIC_`.
+
+| Name | Required | Purpose |
+| --- | --- | --- |
+| `GHL_PRIVATE_INTEGRATION_TOKEN` | Production | Sub-account Private Integration token. Server-only `Authorization: Bearer` header. |
+| `GHL_LOCATION_ID` | If location search is not authorized | HighLevel sub-account / location id. Used when set. If omitted, the server discovers it at runtime from `GET /locations/search`. |
+| `GHL_WEBHOOK_URL` | No | Legacy inbound webhook. Used only when the Private Integration token is unset. |
+| `GHL_WEBHOOK_SECRET` | No | Optional bearer token for the legacy webhook. |
+
+Do not invent a location id. If search returns no unique location and `GHL_LOCATION_ID` is empty, the form fails with a generic recording error.
+
+## Private Integration scopes
+
+Create the token in the Capitol Generators **sub-account** (not agency) under Settings → Private Integrations.
+
+| Scope | Why |
+| --- | --- |
+| `contacts.write` | Upsert contact, add tags, create a follow-up note |
+| `locations.readonly` | Discover `locationId` when `GHL_LOCATION_ID` is not set |
+| `opportunities.readonly` | List pipelines (optional) |
+| `opportunities.write` | Create a follow-up opportunity when a pipeline exists (optional) |
+
+## What the server sends
+
+1. `POST https://services.leadconnectorhq.com/contacts/upsert` with `locationId`, name, email, E.164 phone, ZIP, country `US`, and source.
+2. `POST /contacts/{id}/tags` with `website`, operating mode, `south-louisiana`, and lead type. Tags are added after upsert so an update does not replace existing tags.
+3. If opportunity scopes and a pipeline exist: `POST /opportunities/` on the first pipeline / first stage, status `open`. Duplicate-opportunity errors are ignored.
+4. `POST /contacts/{id}/notes` with the rest of the form (fuel, timeline, square footage, comments, page, attribution).
+
+The browser never calls HighLevel. The token never ships to the client.
 
 ## Test
 
-1. Create an inbound webhook in GHL and paste the URL into `GHL_WEBHOOK_URL`.
-2. Optional: set `GHL_WEBHOOK_SECRET` and verify the bearer header in GHL (or a proxy).
-3. Submit the site form with a real test contact.
-4. Confirm the contact appears in GHL with tags and attribution.
-5. Confirm the website shows the success state only after HTTP 2xx from GHL.
-6. Confirm `lead_submit` fires in the dataLayer only after that success.
+1. Put `GHL_PRIVATE_INTEGRATION_TOKEN` in `.env.local`. Optionally set `GHL_LOCATION_ID`.
+2. Submit the site form with a real test contact.
+3. Confirm the contact appears in HighLevel with a note (and an opportunity if pipelines and scopes allow).
+4. Confirm the website shows the success state only after HTTP 2xx from `/api/lead/`.
+5. Confirm `lead_submit` fires in the dataLayer only after that success.
 
-If GHL returns an error, the site shows a failure message and does **not** fire `lead_submit`.
+If HighLevel cannot be reached or location cannot be resolved, the site shows a failure message and does **not** fire `lead_submit`.
